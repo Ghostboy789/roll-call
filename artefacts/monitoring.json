@@ -1089,7 +1089,43 @@
     "n_30plus_6m": "green",
     "balance_to_original": "red",
     "paid_to_sched": "amber"
-   }
+   },
+   "roll_rate": 0.2033,
+   "predicted_rate": 0.2361,
+   "calibration_ratio": 1.161,
+   "calibration_band": "amber",
+   "by_quintile": [
+    {
+     "quintile": 1,
+     "predicted": 0.0869,
+     "observed": 0.081,
+     "ratio": 1.073
+    },
+    {
+     "quintile": 2,
+     "predicted": 0.1232,
+     "observed": 0.1017,
+     "ratio": 1.211
+    },
+    {
+     "quintile": 3,
+     "predicted": 0.1823,
+     "observed": 0.151,
+     "ratio": 1.207
+    },
+    {
+     "quintile": 4,
+     "predicted": 0.3005,
+     "observed": 0.2488,
+     "ratio": 1.208
+    },
+    {
+     "quintile": 5,
+     "predicted": 0.4876,
+     "observed": 0.434,
+     "ratio": 1.123
+    }
+   ]
   },
   "2026-03": {
    "set": "test",
@@ -1109,7 +1145,43 @@
     "n_30plus_6m": "amber",
     "balance_to_original": "red",
     "paid_to_sched": "amber"
-   }
+   },
+   "roll_rate": 0.2319,
+   "predicted_rate": 0.2425,
+   "calibration_ratio": 1.046,
+   "calibration_band": "green",
+   "by_quintile": [
+    {
+     "quintile": 1,
+     "predicted": 0.0832,
+     "observed": 0.0786,
+     "ratio": 1.058
+    },
+    {
+     "quintile": 2,
+     "predicted": 0.1214,
+     "observed": 0.1186,
+     "ratio": 1.024
+    },
+    {
+     "quintile": 3,
+     "predicted": 0.1901,
+     "observed": 0.1921,
+     "ratio": 0.989
+    },
+    {
+     "quintile": 4,
+     "predicted": 0.318,
+     "observed": 0.2914,
+     "ratio": 1.091
+    },
+    {
+     "quintile": 5,
+     "predicted": 0.4997,
+     "observed": 0.4786,
+     "ratio": 1.044
+    }
+   ]
   },
   "2026-04": {
    "set": "test",
@@ -1129,7 +1201,43 @@
     "n_30plus_6m": "green",
     "balance_to_original": "red",
     "paid_to_sched": "green"
-   }
+   },
+   "roll_rate": 0.2255,
+   "predicted_rate": 0.2357,
+   "calibration_ratio": 1.045,
+   "calibration_band": "green",
+   "by_quintile": [
+    {
+     "quintile": 1,
+     "predicted": 0.0858,
+     "observed": 0.0712,
+     "ratio": 1.206
+    },
+    {
+     "quintile": 2,
+     "predicted": 0.1236,
+     "observed": 0.1343,
+     "ratio": 0.92
+    },
+    {
+     "quintile": 3,
+     "predicted": 0.1871,
+     "observed": 0.1915,
+     "ratio": 0.977
+    },
+    {
+     "quintile": 4,
+     "predicted": 0.3039,
+     "observed": 0.2641,
+     "ratio": 1.151
+    },
+    {
+     "quintile": 5,
+     "predicted": 0.4783,
+     "observed": 0.4666,
+     "ratio": 1.025
+    }
+   ]
   },
   "2026-05": {
    "set": "test",
@@ -1149,7 +1257,43 @@
     "n_30plus_6m": "amber",
     "balance_to_original": "red",
     "paid_to_sched": "green"
-   }
+   },
+   "roll_rate": 0.2397,
+   "predicted_rate": 0.2375,
+   "calibration_ratio": 0.991,
+   "calibration_band": "green",
+   "by_quintile": [
+    {
+     "quintile": 1,
+     "predicted": 0.086,
+     "observed": 0.0734,
+     "ratio": 1.172
+    },
+    {
+     "quintile": 2,
+     "predicted": 0.1251,
+     "observed": 0.1295,
+     "ratio": 0.966
+    },
+    {
+     "quintile": 3,
+     "predicted": 0.1911,
+     "observed": 0.1976,
+     "ratio": 0.967
+    },
+    {
+     "quintile": 4,
+     "predicted": 0.3069,
+     "observed": 0.3197,
+     "ratio": 0.96
+    },
+    {
+     "quintile": 5,
+     "predicted": 0.4784,
+     "observed": 0.4784,
+     "ratio": 1.0
+    }
+   ]
   },
   "2026-06": {
    "set": "test",
@@ -1169,7 +1313,43 @@
     "n_30plus_6m": "green",
     "balance_to_original": "red",
     "paid_to_sched": "green"
-   }
+   },
+   "roll_rate": 0.2101,
+   "predicted_rate": 0.2297,
+   "calibration_ratio": 1.093,
+   "calibration_band": "green",
+   "by_quintile": [
+    {
+     "quintile": 1,
+     "predicted": 0.0855,
+     "observed": 0.0824,
+     "ratio": 1.037
+    },
+    {
+     "quintile": 2,
+     "predicted": 0.1231,
+     "observed": 0.1072,
+     "ratio": 1.148
+    },
+    {
+     "quintile": 3,
+     "predicted": 0.1813,
+     "observed": 0.1834,
+     "ratio": 0.989
+    },
+    {
+     "quintile": 4,
+     "predicted": 0.29,
+     "observed": 0.2722,
+     "ratio": 1.066
+    },
+    {
+     "quintile": 5,
+     "predicted": 0.4685,
+     "observed": 0.4052,
+     "ratio": 1.156
+    }
+   ]
   },
   "2026-07": {
    "set": "test",
@@ -1189,7 +1369,43 @@
     "n_30plus_6m": "green",
     "balance_to_original": "red",
     "paid_to_sched": "green"
-   }
+   },
+   "roll_rate": 0.2274,
+   "predicted_rate": 0.2315,
+   "calibration_ratio": 1.018,
+   "calibration_band": "green",
+   "by_quintile": [
+    {
+     "quintile": 1,
+     "predicted": 0.0866,
+     "observed": 0.088,
+     "ratio": 0.984
+    },
+    {
+     "quintile": 2,
+     "predicted": 0.1234,
+     "observed": 0.1492,
+     "ratio": 0.827
+    },
+    {
+     "quintile": 3,
+     "predicted": 0.1811,
+     "observed": 0.1762,
+     "ratio": 1.028
+    },
+    {
+     "quintile": 4,
+     "predicted": 0.2939,
+     "observed": 0.2883,
+     "ratio": 1.019
+    },
+    {
+     "quintile": 5,
+     "predicted": 0.4722,
+     "observed": 0.435,
+     "ratio": 1.085
+    }
+   ]
   },
   "2026-08": {
    "set": "test",
@@ -1209,7 +1425,43 @@
     "n_30plus_6m": "green",
     "balance_to_original": "red",
     "paid_to_sched": "green"
-   }
+   },
+   "roll_rate": 0.2375,
+   "predicted_rate": 0.2286,
+   "calibration_ratio": 0.962,
+   "calibration_band": "green",
+   "by_quintile": [
+    {
+     "quintile": 1,
+     "predicted": 0.0857,
+     "observed": 0.099,
+     "ratio": 0.866
+    },
+    {
+     "quintile": 2,
+     "predicted": 0.1216,
+     "observed": 0.1437,
+     "ratio": 0.846
+    },
+    {
+     "quintile": 3,
+     "predicted": 0.1761,
+     "observed": 0.1885,
+     "ratio": 0.934
+    },
+    {
+     "quintile": 4,
+     "predicted": 0.29,
+     "observed": 0.2814,
+     "ratio": 1.03
+    },
+    {
+     "quintile": 5,
+     "predicted": 0.4694,
+     "observed": 0.475,
+     "ratio": 0.988
+    }
+   ]
   },
   "2026-09": {
    "set": "test",
@@ -1229,7 +1481,43 @@
     "n_30plus_6m": "green",
     "balance_to_original": "red",
     "paid_to_sched": "green"
-   }
+   },
+   "roll_rate": 0.2019,
+   "predicted_rate": 0.2257,
+   "calibration_ratio": 1.118,
+   "calibration_band": "green",
+   "by_quintile": [
+    {
+     "quintile": 1,
+     "predicted": 0.0834,
+     "observed": 0.0678,
+     "ratio": 1.231
+    },
+    {
+     "quintile": 2,
+     "predicted": 0.118,
+     "observed": 0.0964,
+     "ratio": 1.224
+    },
+    {
+     "quintile": 3,
+     "predicted": 0.1713,
+     "observed": 0.1591,
+     "ratio": 1.076
+    },
+    {
+     "quintile": 4,
+     "predicted": 0.2845,
+     "observed": 0.2415,
+     "ratio": 1.178
+    },
+    {
+     "quintile": 5,
+     "predicted": 0.4711,
+     "observed": 0.4448,
+     "ratio": 1.059
+    }
+   ]
   },
   "2026-10": {
    "set": "test",
@@ -1249,7 +1537,43 @@
     "n_30plus_6m": "green",
     "balance_to_original": "red",
     "paid_to_sched": "green"
-   }
+   },
+   "roll_rate": 0.235,
+   "predicted_rate": 0.2306,
+   "calibration_ratio": 0.981,
+   "calibration_band": "green",
+   "by_quintile": [
+    {
+     "quintile": 1,
+     "predicted": 0.0858,
+     "observed": 0.089,
+     "ratio": 0.964
+    },
+    {
+     "quintile": 2,
+     "predicted": 0.1199,
+     "observed": 0.1265,
+     "ratio": 0.948
+    },
+    {
+     "quintile": 3,
+     "predicted": 0.1766,
+     "observed": 0.1818,
+     "ratio": 0.971
+    },
+    {
+     "quintile": 4,
+     "predicted": 0.2984,
+     "observed": 0.2877,
+     "ratio": 1.037
+    },
+    {
+     "quintile": 5,
+     "predicted": 0.4727,
+     "observed": 0.4902,
+     "ratio": 0.964
+    }
+   ]
   }
  },
  "roll_rates": {
@@ -4986,6 +5310,1314 @@
     "paid off": {
      "loans": 384,
      "balance": 5278539.68
+    }
+   }
+  },
+  "2026-02": {
+   "1-29": {
+    "1-29": {
+     "loans": 3494,
+     "balance": 74865269.36
+    },
+    "30-59": {
+     "loans": 1270,
+     "balance": 25101129.43
+    },
+    "90+": {
+     "loans": 1,
+     "balance": 21340.58
+    },
+    "charged off": {
+     "loans": 7,
+     "balance": 136371.16
+    },
+    "current": {
+     "loans": 1394,
+     "balance": 28957599.64
+    },
+    "paid off": {
+     "loans": 125,
+     "balance": 1842362.02
+    }
+   },
+   "30-59": {
+    "1-29": {
+     "loans": 812,
+     "balance": 17883241.59
+    },
+    "30-59": {
+     "loans": 2184,
+     "balance": 49289324.21
+    },
+    "60-89": {
+     "loans": 1003,
+     "balance": 20079047.93
+    },
+    "charged off": {
+     "loans": 13,
+     "balance": 257472.52
+    },
+    "current": {
+     "loans": 472,
+     "balance": 9918885.94
+    },
+    "paid off": {
+     "loans": 61,
+     "balance": 433169.1
+    }
+   },
+   "60-89": {
+    "1-29": {
+     "loans": 166,
+     "balance": 3829943.23
+    },
+    "30-59": {
+     "loans": 380,
+     "balance": 8509020.1
+    },
+    "60-89": {
+     "loans": 1049,
+     "balance": 24894762.18
+    },
+    "90+": {
+     "loans": 516,
+     "balance": 10362787.67
+    },
+    "charged off": {
+     "loans": 25,
+     "balance": 516209.45
+    },
+    "current": {
+     "loans": 193,
+     "balance": 4022273.04
+    },
+    "paid off": {
+     "loans": 29,
+     "balance": 93299.47
+    }
+   },
+   "90+": {
+    "1-29": {
+     "loans": 33,
+     "balance": 704943.06
+    },
+    "30-59": {
+     "loans": 23,
+     "balance": 536604.73
+    },
+    "60-89": {
+     "loans": 114,
+     "balance": 2708878.02
+    },
+    "90+": {
+     "loans": 190,
+     "balance": 4397666.02
+    },
+    "charged off": {
+     "loans": 396,
+     "balance": 7390044.99
+    },
+    "current": {
+     "loans": 48,
+     "balance": 921233.22
+    },
+    "paid off": {
+     "loans": 19,
+     "balance": 82217.13
+    }
+   },
+   "current": {
+    "1-29": {
+     "loans": 2497,
+     "balance": 49004509.24
+    },
+    "30-59": {
+     "loans": 290,
+     "balance": 6127859.68
+    },
+    "60-89": {
+     "loans": 5,
+     "balance": 98375.6
+    },
+    "charged off": {
+     "loans": 2,
+     "balance": 12481.73
+    },
+    "current": {
+     "loans": 13957,
+     "balance": 271623416.48
+    },
+    "paid off": {
+     "loans": 446,
+     "balance": 5767185.85
+    }
+   }
+  },
+  "2026-03": {
+   "1-29": {
+    "1-29": {
+     "loans": 4023,
+     "balance": 85289763.72
+    },
+    "30-59": {
+     "loans": 1612,
+     "balance": 32007461.37
+    },
+    "charged off": {
+     "loans": 9,
+     "balance": 184429.51
+    },
+    "current": {
+     "loans": 1220,
+     "balance": 25041335.9
+    },
+    "paid off": {
+     "loans": 136,
+     "balance": 1683269.47
+    }
+   },
+   "30-59": {
+    "1-29": {
+     "loans": 635,
+     "balance": 14207133.39
+    },
+    "30-59": {
+     "loans": 2071,
+     "balance": 46193560.73
+    },
+    "60-89": {
+     "loans": 979,
+     "balance": 19374352.12
+    },
+    "90+": {
+     "loans": 2,
+     "balance": 49996.69
+    },
+    "charged off": {
+     "loans": 16,
+     "balance": 337224.39
+    },
+    "current": {
+     "loans": 385,
+     "balance": 8148228.92
+    },
+    "paid off": {
+     "loans": 57,
+     "balance": 391426.75
+    }
+   },
+   "60-89": {
+    "1-29": {
+     "loans": 114,
+     "balance": 2512489.5
+    },
+    "30-59": {
+     "loans": 317,
+     "balance": 7371945.37
+    },
+    "60-89": {
+     "loans": 997,
+     "balance": 23265053.3
+    },
+    "90+": {
+     "loans": 556,
+     "balance": 10747980.14
+    },
+    "charged off": {
+     "loans": 23,
+     "balance": 555296.85
+    },
+    "current": {
+     "loans": 141,
+     "balance": 2934188.15
+    },
+    "paid off": {
+     "loans": 20,
+     "balance": 133045.77
+    }
+   },
+   "90+": {
+    "1-29": {
+     "loans": 17,
+     "balance": 452089.66
+    },
+    "30-59": {
+     "loans": 22,
+     "balance": 492781.74
+    },
+    "60-89": {
+     "loans": 96,
+     "balance": 2247766.31
+    },
+    "90+": {
+     "loans": 180,
+     "balance": 4433337.9
+    },
+    "charged off": {
+     "loans": 351,
+     "balance": 6412407.1
+    },
+    "current": {
+     "loans": 32,
+     "balance": 686091.43
+    },
+    "paid off": {
+     "loans": 9,
+     "balance": 15564.43
+    }
+   },
+   "current": {
+    "1-29": {
+     "loans": 2028,
+     "balance": 39203682.75
+    },
+    "30-59": {
+     "loans": 123,
+     "balance": 2622175.57
+    },
+    "60-89": {
+     "loans": 2,
+     "balance": 38234.52
+    },
+    "charged off": {
+     "loans": 2,
+     "balance": 43789.97
+    },
+    "current": {
+     "loans": 13531,
+     "balance": 259913013.56
+    },
+    "paid off": {
+     "loans": 376,
+     "balance": 5740563.4
+    },
+    "repurchased": {
+     "loans": 1,
+     "balance": 27542.54
+    }
+   }
+  },
+  "2026-04": {
+   "1-29": {
+    "1-29": {
+     "loans": 3934,
+     "balance": 81993541.59
+    },
+    "30-59": {
+     "loans": 1523,
+     "balance": 30886329.67
+    },
+    "60-89": {
+     "loans": 3,
+     "balance": 48469.94
+    },
+    "charged off": {
+     "loans": 9,
+     "balance": 201195.96
+    },
+    "current": {
+     "loans": 1220,
+     "balance": 24784947.62
+    },
+    "paid off": {
+     "loans": 126,
+     "balance": 1965819.14
+    }
+   },
+   "30-59": {
+    "1-29": {
+     "loans": 652,
+     "balance": 14194510.95
+    },
+    "30-59": {
+     "loans": 2054,
+     "balance": 45312525.44
+    },
+    "60-89": {
+     "loans": 1036,
+     "balance": 20502289.52
+    },
+    "90+": {
+     "loans": 2,
+     "balance": 22840.4
+    },
+    "charged off": {
+     "loans": 23,
+     "balance": 503374.26
+    },
+    "current": {
+     "loans": 327,
+     "balance": 6916040.63
+    },
+    "paid off": {
+     "loans": 48,
+     "balance": 504715.87
+    }
+   },
+   "60-89": {
+    "1-29": {
+     "loans": 104,
+     "balance": 2420310.31
+    },
+    "30-59": {
+     "loans": 313,
+     "balance": 6972783.1
+    },
+    "60-89": {
+     "loans": 993,
+     "balance": 23080602.67
+    },
+    "90+": {
+     "loans": 502,
+     "balance": 9390664.11
+    },
+    "charged off": {
+     "loans": 17,
+     "balance": 310777.15
+    },
+    "current": {
+     "loans": 121,
+     "balance": 2251101.88
+    },
+    "paid off": {
+     "loans": 22,
+     "balance": 257549.82
+    }
+   },
+   "90+": {
+    "1-29": {
+     "loans": 24,
+     "balance": 511213.65
+    },
+    "30-59": {
+     "loans": 14,
+     "balance": 317538.49
+    },
+    "60-89": {
+     "loans": 99,
+     "balance": 2429531.24
+    },
+    "90+": {
+     "loans": 185,
+     "balance": 4187825.62
+    },
+    "charged off": {
+     "loans": 371,
+     "balance": 7017654.73
+    },
+    "current": {
+     "loans": 32,
+     "balance": 625658.18
+    },
+    "paid off": {
+     "loans": 13,
+     "balance": 96124.99
+    }
+   },
+   "current": {
+    "1-29": {
+     "loans": 1895,
+     "balance": 36017898.06
+    },
+    "30-59": {
+     "loans": 122,
+     "balance": 2621026.29
+    },
+    "60-89": {
+     "loans": 4,
+     "balance": 20772.45
+    },
+    "charged off": {
+     "loans": 2,
+     "balance": 31548.48
+    },
+    "current": {
+     "loans": 12911,
+     "balance": 245292647.5
+    },
+    "paid off": {
+     "loans": 373,
+     "balance": 5713816.83
+    }
+   }
+  },
+  "2026-05": {
+   "1-29": {
+    "1-29": {
+     "loans": 3820,
+     "balance": 79508958.87
+    },
+    "30-59": {
+     "loans": 1568,
+     "balance": 30514102.09
+    },
+    "60-89": {
+     "loans": 7,
+     "balance": 192868.63
+    },
+    "charged off": {
+     "loans": 7,
+     "balance": 88575.12
+    },
+    "current": {
+     "loans": 1057,
+     "balance": 21079044.14
+    },
+    "paid off": {
+     "loans": 144,
+     "balance": 2030116.67
+    }
+   },
+   "30-59": {
+    "1-29": {
+     "loans": 565,
+     "balance": 12424427.72
+    },
+    "30-59": {
+     "loans": 2090,
+     "balance": 45528758.21
+    },
+    "60-89": {
+     "loans": 991,
+     "balance": 19826011.09
+    },
+    "90+": {
+     "loans": 1,
+     "balance": 8048.74
+    },
+    "charged off": {
+     "loans": 18,
+     "balance": 379957.56
+    },
+    "current": {
+     "loans": 304,
+     "balance": 6514238.47
+    },
+    "paid off": {
+     "loans": 56,
+     "balance": 729559.51
+    }
+   },
+   "60-89": {
+    "1-29": {
+     "loans": 123,
+     "balance": 2753901.88
+    },
+    "30-59": {
+     "loans": 281,
+     "balance": 6440267.72
+    },
+    "60-89": {
+     "loans": 989,
+     "balance": 22616450.79
+    },
+    "90+": {
+     "loans": 582,
+     "balance": 11037576.34
+    },
+    "charged off": {
+     "loans": 14,
+     "balance": 277752.54
+    },
+    "current": {
+     "loans": 125,
+     "balance": 2543027.99
+    },
+    "paid off": {
+     "loans": 19,
+     "balance": 103892.99
+    }
+   },
+   "90+": {
+    "1-29": {
+     "loans": 28,
+     "balance": 587691.57
+    },
+    "30-59": {
+     "loans": 17,
+     "balance": 399216.01
+    },
+    "60-89": {
+     "loans": 89,
+     "balance": 2029692.55
+    },
+    "90+": {
+     "loans": 172,
+     "balance": 3868382.09
+    },
+    "charged off": {
+     "loans": 343,
+     "balance": 5964926.66
+    },
+    "current": {
+     "loans": 31,
+     "balance": 669373.68
+    },
+    "paid off": {
+     "loans": 9,
+     "balance": 36141.64
+    }
+   },
+   "current": {
+    "1-29": {
+     "loans": 1959,
+     "balance": 36975542.94
+    },
+    "30-59": {
+     "loans": 134,
+     "balance": 2747230.3
+    },
+    "60-89": {
+     "loans": 2,
+     "balance": 39231.4
+    },
+    "charged off": {
+     "loans": 4,
+     "balance": 41040.63
+    },
+    "current": {
+     "loans": 12144,
+     "balance": 227937265.36
+    },
+    "paid off": {
+     "loans": 368,
+     "balance": 5547812.13
+    }
+   }
+  },
+  "2026-06": {
+   "1-29": {
+    "1-29": {
+     "loans": 3658,
+     "balance": 75082026.45
+    },
+    "30-59": {
+     "loans": 1349,
+     "balance": 26542386.63
+    },
+    "60-89": {
+     "loans": 2,
+     "balance": 51560.01
+    },
+    "90+": {
+     "loans": 1,
+     "balance": 33899.02
+    },
+    "charged off": {
+     "loans": 7,
+     "balance": 152965.8
+    },
+    "current": {
+     "loans": 1337,
+     "balance": 26632977.96
+    },
+    "paid off": {
+     "loans": 134,
+     "balance": 2096846.71
+    },
+    "repurchased": {
+     "loans": 1,
+     "balance": 20030.1
+    }
+   },
+   "30-59": {
+    "1-29": {
+     "loans": 623,
+     "balance": 12872271.33
+    },
+    "30-59": {
+     "loans": 2076,
+     "balance": 44840326.65
+    },
+    "60-89": {
+     "loans": 970,
+     "balance": 19157527.08
+    },
+    "90+": {
+     "loans": 2,
+     "balance": 32266.49
+    },
+    "charged off": {
+     "loans": 23,
+     "balance": 497031.75
+    },
+    "current": {
+     "loans": 336,
+     "balance": 6912043.05
+    },
+    "paid off": {
+     "loans": 59,
+     "balance": 603911.23
+    }
+   },
+   "60-89": {
+    "1-29": {
+     "loans": 99,
+     "balance": 2247389.37
+    },
+    "30-59": {
+     "loans": 331,
+     "balance": 7407718.56
+    },
+    "60-89": {
+     "loans": 969,
+     "balance": 21643556.94
+    },
+    "90+": {
+     "loans": 507,
+     "balance": 9717359.17
+    },
+    "charged off": {
+     "loans": 23,
+     "balance": 556391.92
+    },
+    "current": {
+     "loans": 129,
+     "balance": 2713485.79
+    },
+    "paid off": {
+     "loans": 16,
+     "balance": 177634.66
+    }
+   },
+   "90+": {
+    "1-29": {
+     "loans": 19,
+     "balance": 490312.87
+    },
+    "30-59": {
+     "loans": 13,
+     "balance": 231356.45
+    },
+    "60-89": {
+     "loans": 74,
+     "balance": 1634492.16
+    },
+    "90+": {
+     "loans": 169,
+     "balance": 3757769.71
+    },
+    "charged off": {
+     "loans": 440,
+     "balance": 8059892.88
+    },
+    "current": {
+     "loans": 30,
+     "balance": 573264.56
+    },
+    "paid off": {
+     "loans": 10,
+     "balance": 111533.76
+    }
+   },
+   "current": {
+    "1-29": {
+     "loans": 1566,
+     "balance": 29316654.2
+    },
+    "30-59": {
+     "loans": 93,
+     "balance": 1871582.42
+    },
+    "60-89": {
+     "loans": 2,
+     "balance": 2314.71
+    },
+    "charged off": {
+     "loans": 4,
+     "balance": 81549.76
+    },
+    "current": {
+     "loans": 11658,
+     "balance": 216254200.22
+    },
+    "paid off": {
+     "loans": 337,
+     "balance": 4891006.02
+    }
+   }
+  },
+  "2026-07": {
+   "1-29": {
+    "1-29": {
+     "loans": 3476,
+     "balance": 70592328.05
+    },
+    "30-59": {
+     "loans": 1338,
+     "balance": 25793017.75
+    },
+    "60-89": {
+     "loans": 3,
+     "balance": 47477.16
+    },
+    "90+": {
+     "loans": 1,
+     "balance": 29124.78
+    },
+    "charged off": {
+     "loans": 12,
+     "balance": 248292.16
+    },
+    "current": {
+     "loans": 1035,
+     "balance": 20371419.41
+    },
+    "paid off": {
+     "loans": 99,
+     "balance": 1348534.31
+    }
+   },
+   "30-59": {
+    "1-29": {
+     "loans": 549,
+     "balance": 11614546.66
+    },
+    "30-59": {
+     "loans": 2023,
+     "balance": 43056066.54
+    },
+    "60-89": {
+     "loans": 901,
+     "balance": 17701032.04
+    },
+    "90+": {
+     "loans": 2,
+     "balance": 52257.81
+    },
+    "charged off": {
+     "loans": 22,
+     "balance": 481130.43
+    },
+    "current": {
+     "loans": 328,
+     "balance": 6879964.2
+    },
+    "paid off": {
+     "loans": 37,
+     "balance": 363725.53
+    }
+   },
+   "60-89": {
+    "1-29": {
+     "loans": 111,
+     "balance": 2475226.85
+    },
+    "30-59": {
+     "loans": 322,
+     "balance": 6969657.37
+    },
+    "60-89": {
+     "loans": 940,
+     "balance": 20478308.46
+    },
+    "90+": {
+     "loans": 468,
+     "balance": 8826998.98
+    },
+    "charged off": {
+     "loans": 24,
+     "balance": 510164.86
+    },
+    "current": {
+     "loans": 128,
+     "balance": 2787586.9
+    },
+    "paid off": {
+     "loans": 19,
+     "balance": 196850.63
+    }
+   },
+   "90+": {
+    "1-29": {
+     "loans": 21,
+     "balance": 433276.9
+    },
+    "30-59": {
+     "loans": 16,
+     "balance": 435893.23
+    },
+    "60-89": {
+     "loans": 61,
+     "balance": 1365659.66
+    },
+    "90+": {
+     "loans": 164,
+     "balance": 3584144.28
+    },
+    "charged off": {
+     "loans": 383,
+     "balance": 7099218.86
+    },
+    "current": {
+     "loans": 27,
+     "balance": 574541.44
+    },
+    "paid off": {
+     "loans": 7,
+     "balance": 20705.39
+    }
+   },
+   "current": {
+    "1-29": {
+     "loans": 1653,
+     "balance": 30687781.1
+    },
+    "30-59": {
+     "loans": 126,
+     "balance": 2812520.5
+    },
+    "60-89": {
+     "loans": 1,
+     "balance": 4389.6
+    },
+    "charged off": {
+     "loans": 3,
+     "balance": 66353.26
+    },
+    "current": {
+     "loans": 11421,
+     "balance": 208821113.4
+    },
+    "paid off": {
+     "loans": 286,
+     "balance": 4217418.95
+    }
+   }
+  },
+  "2026-08": {
+   "1-29": {
+    "1-29": {
+     "loans": 3434,
+     "balance": 68622772.16
+    },
+    "30-59": {
+     "loans": 1366,
+     "balance": 26498012.22
+    },
+    "60-89": {
+     "loans": 3,
+     "balance": 18720.67
+    },
+    "90+": {
+     "loans": 1,
+     "balance": 7044.43
+    },
+    "charged off": {
+     "loans": 10,
+     "balance": 210531.35
+    },
+    "current": {
+     "loans": 895,
+     "balance": 17464889.87
+    },
+    "paid off": {
+     "loans": 101,
+     "balance": 1436076.57
+    }
+   },
+   "30-59": {
+    "1-29": {
+     "loans": 555,
+     "balance": 11138972.94
+    },
+    "30-59": {
+     "loans": 1990,
+     "balance": 42182572.36
+    },
+    "60-89": {
+     "loans": 901,
+     "balance": 17588043.93
+    },
+    "90+": {
+     "loans": 3,
+     "balance": 52981.3
+    },
+    "charged off": {
+     "loans": 20,
+     "balance": 337021.52
+    },
+    "current": {
+     "loans": 311,
+     "balance": 6551798.55
+    },
+    "paid off": {
+     "loans": 44,
+     "balance": 494452.55
+    }
+   },
+   "60-89": {
+    "1-29": {
+     "loans": 113,
+     "balance": 2569502.78
+    },
+    "30-59": {
+     "loans": 292,
+     "balance": 6131953.54
+    },
+    "60-89": {
+     "loans": 926,
+     "balance": 19772116.45
+    },
+    "90+": {
+     "loans": 432,
+     "balance": 8114059.53
+    },
+    "charged off": {
+     "loans": 21,
+     "balance": 423503.51
+    },
+    "current": {
+     "loans": 99,
+     "balance": 2222567.97
+    },
+    "paid off": {
+     "loans": 22,
+     "balance": 133708.48
+    }
+   },
+   "90+": {
+    "1-29": {
+     "loans": 21,
+     "balance": 376750.28
+    },
+    "30-59": {
+     "loans": 12,
+     "balance": 216164.75
+    },
+    "60-89": {
+     "loans": 73,
+     "balance": 1590862.2
+    },
+    "90+": {
+     "loans": 142,
+     "balance": 3059346.56
+    },
+    "charged off": {
+     "loans": 357,
+     "balance": 6712528.02
+    },
+    "current": {
+     "loans": 19,
+     "balance": 392097.63
+    },
+    "paid off": {
+     "loans": 11,
+     "balance": 116153.97
+    }
+   },
+   "current": {
+    "1-29": {
+     "loans": 1635,
+     "balance": 31112030.53
+    },
+    "30-59": {
+     "loans": 93,
+     "balance": 1671090.1
+    },
+    "60-89": {
+     "loans": 2,
+     "balance": 31104.54
+    },
+    "90+": {
+     "loans": 1,
+     "balance": 5055.8
+    },
+    "charged off": {
+     "loans": 7,
+     "balance": 125019.08
+    },
+    "current": {
+     "loans": 10881,
+     "balance": 195747731.92
+    },
+    "paid off": {
+     "loans": 320,
+     "balance": 4697708.45
+    }
+   }
+  },
+  "2026-09": {
+   "1-29": {
+    "1-29": {
+     "loans": 3291,
+     "balance": 65114636.45
+    },
+    "30-59": {
+     "loans": 1144,
+     "balance": 22111979.24
+    },
+    "60-89": {
+     "loans": 3,
+     "balance": 54006.29
+    },
+    "charged off": {
+     "loans": 14,
+     "balance": 296806.28
+    },
+    "current": {
+     "loans": 1204,
+     "balance": 23399912.99
+    },
+    "missing": {
+     "loans": 1,
+     "balance": 0.18
+    },
+    "paid off": {
+     "loans": 98,
+     "balance": 1296400.8
+    }
+   },
+   "30-59": {
+    "1-29": {
+     "loans": 616,
+     "balance": 12432987.92
+    },
+    "30-59": {
+     "loans": 1940,
+     "balance": 40720775.62
+    },
+    "60-89": {
+     "loans": 801,
+     "balance": 15309612.36
+    },
+    "charged off": {
+     "loans": 15,
+     "balance": 294246.49
+    },
+    "current": {
+     "loans": 341,
+     "balance": 6877654.98
+    },
+    "paid off": {
+     "loans": 37,
+     "balance": 370287.07
+    }
+   },
+   "60-89": {
+    "1-29": {
+     "loans": 108,
+     "balance": 2273623.37
+    },
+    "30-59": {
+     "loans": 313,
+     "balance": 6263908.15
+    },
+    "60-89": {
+     "loans": 914,
+     "balance": 19363169.72
+    },
+    "90+": {
+     "loans": 428,
+     "balance": 8092455.38
+    },
+    "charged off": {
+     "loans": 21,
+     "balance": 443567.2
+    },
+    "current": {
+     "loans": 101,
+     "balance": 2158141.96
+    },
+    "paid off": {
+     "loans": 18,
+     "balance": 168628.45
+    }
+   },
+   "90+": {
+    "1-29": {
+     "loans": 16,
+     "balance": 342881.15
+    },
+    "30-59": {
+     "loans": 11,
+     "balance": 230954.64
+    },
+    "60-89": {
+     "loans": 52,
+     "balance": 1169189.21
+    },
+    "90+": {
+     "loans": 134,
+     "balance": 2739131.83
+    },
+    "charged off": {
+     "loans": 337,
+     "balance": 6265852.57
+    },
+    "current": {
+     "loans": 23,
+     "balance": 428807.97
+    },
+    "paid off": {
+     "loans": 6,
+     "balance": 25236.3
+    }
+   },
+   "current": {
+    "1-29": {
+     "loans": 1308,
+     "balance": 24414412.3
+    },
+    "30-59": {
+     "loans": 97,
+     "balance": 1895792.95
+    },
+    "charged off": {
+     "loans": 5,
+     "balance": 53043.31
+    },
+    "current": {
+     "loans": 10518,
+     "balance": 186612538.97
+    },
+    "paid off": {
+     "loans": 275,
+     "balance": 3721094.47
+    }
+   }
+  },
+  "2026-10": {
+   "1-29": {
+    "1-29": {
+     "loans": 3174,
+     "balance": 61758941.78
+    },
+    "30-59": {
+     "loans": 1242,
+     "balance": 23803426.73
+    },
+    "60-89": {
+     "loans": 4,
+     "balance": 69487.66
+    },
+    "charged off": {
+     "loans": 7,
+     "balance": 95806.21
+    },
+    "current": {
+     "loans": 847,
+     "balance": 16385183.99
+    },
+    "paid off": {
+     "loans": 62,
+     "balance": 896858.21
+    }
+   },
+   "30-59": {
+    "1-29": {
+     "loans": 459,
+     "balance": 9345588.8
+    },
+    "30-59": {
+     "loans": 1810,
+     "balance": 37584341.68
+    },
+    "60-89": {
+     "loans": 949,
+     "balance": 17968656.24
+    },
+    "90+": {
+     "loans": 2,
+     "balance": 66459.02
+    },
+    "charged off": {
+     "loans": 10,
+     "balance": 200930.82
+    },
+    "current": {
+     "loans": 242,
+     "balance": 4978856.45
+    },
+    "paid off": {
+     "loans": 33,
+     "balance": 358203.77
+    }
+   },
+   "60-89": {
+    "1-29": {
+     "loans": 76,
+     "balance": 1525078.63
+    },
+    "30-59": {
+     "loans": 236,
+     "balance": 4791686.74
+    },
+    "60-89": {
+     "loans": 877,
+     "balance": 18776250.6
+    },
+    "90+": {
+     "loans": 467,
+     "balance": 8300896.16
+    },
+    "charged off": {
+     "loans": 21,
+     "balance": 500263.37
+    },
+    "current": {
+     "loans": 78,
+     "balance": 1634813.45
+    },
+    "paid off": {
+     "loans": 12,
+     "balance": 128299.88
+    }
+   },
+   "90+": {
+    "1-29": {
+     "loans": 20,
+     "balance": 423196.72
+    },
+    "30-59": {
+     "loans": 12,
+     "balance": 205317.9
+    },
+    "60-89": {
+     "loans": 54,
+     "balance": 1178603.33
+    },
+    "90+": {
+     "loans": 126,
+     "balance": 2716907.05
+    },
+    "charged off": {
+     "loans": 317,
+     "balance": 5765305.03
+    },
+    "current": {
+     "loans": 22,
+     "balance": 478050.58
+    },
+    "paid off": {
+     "loans": 10,
+     "balance": 27007.35
+    }
+   },
+   "current": {
+    "1-29": {
+     "loans": 1633,
+     "balance": 30027759.55
+    },
+    "30-59": {
+     "loans": 125,
+     "balance": 2556278.35
+    },
+    "60-89": {
+     "loans": 4,
+     "balance": 31736.53
+    },
+    "charged off": {
+     "loans": 1,
+     "balance": 362.66
+    },
+    "current": {
+     "loans": 10165,
+     "balance": 177330072.85
+    },
+    "paid off": {
+     "loans": 259,
+     "balance": 3446996.27
     }
    }
   }

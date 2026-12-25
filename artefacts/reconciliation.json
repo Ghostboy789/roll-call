@@ -1,12 +1,25 @@
 [
  {
+  "month": "2024-01",
+  "continuing": null,
+  "off_by_more_than_1": null,
+  "total_abs_gap": null,
+  "rows": 68196,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 55075,
+  "open_loans": 68196,
+  "open_balance": 1642638445.9
+ },
+ {
   "month": "2024-02",
   "continuing": 68196,
   "off_by_more_than_1": 0,
   "total_abs_gap": 0.0,
   "rows": 68196,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 52196
+  "explicit_zero_status": 52196,
+  "open_loans": 67554,
+  "open_balance": 1614177856.98
  },
  {
   "month": "2024-03",
@@ -15,7 +28,9 @@
   "total_abs_gap": 0.0,
   "rows": 67556,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 49559
+  "explicit_zero_status": 49559,
+  "open_loans": 66821,
+  "open_balance": 1581995074.53
  },
  {
   "month": "2024-04",
@@ -24,7 +39,9 @@
   "total_abs_gap": 0.0,
   "rows": 66862,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 45709
+  "explicit_zero_status": 45709,
+  "open_loans": 65914,
+  "open_balance": 1546639267.41
  },
  {
   "month": "2024-05",
@@ -33,7 +50,9 @@
   "total_abs_gap": 0.0,
   "rows": 66036,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 43868
+  "explicit_zero_status": 43868,
+  "open_loans": 64692,
+  "open_balance": 1503248277.22
  },
  {
   "month": "2024-06",
@@ -42,7 +61,9 @@
   "total_abs_gap": 0.0,
   "rows": 65072,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 40618
+  "explicit_zero_status": 40618,
+  "open_loans": 63219,
+  "open_balance": 1455746347.26
  },
  {
   "month": "2024-07",
@@ -51,7 +72,9 @@
   "total_abs_gap": 0.0,
   "rows": 63944,
   "status_omitted_set_to_0": 37825,
-  "explicit_zero_status": 0
+  "explicit_zero_status": 0,
+  "open_loans": 61582,
+  "open_balance": 1403962713.66
  },
  {
   "month": "2024-08",
@@ -60,7 +83,9 @@
   "total_abs_gap": 0.0,
   "rows": 62825,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 37557
+  "explicit_zero_status": 37557,
+  "open_loans": 59875,
+  "open_balance": 1352679447.3
  },
  {
   "month": "2024-09",
@@ -69,7 +94,9 @@
   "total_abs_gap": 0.0,
   "rows": 61866,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 35131
+  "explicit_zero_status": 35131,
+  "open_loans": 58190,
+  "open_balance": 1303442185.35
  },
  {
   "month": "2024-10",
@@ -78,7 +105,9 @@
   "total_abs_gap": 0.0,
   "rows": 60963,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 34708
+  "explicit_zero_status": 34708,
+  "open_loans": 56446,
+  "open_balance": 1252306221.12
  },
  {
   "month": "2024-11",
@@ -87,7 +116,9 @@
   "total_abs_gap": 0.0,
   "rows": 59915,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 33232
+  "explicit_zero_status": 33232,
+  "open_loans": 54806,
+  "open_balance": 1204658634.89
  },
  {
   "month": "2024-12",
@@ -96,7 +127,9 @@
   "total_abs_gap": 0.0,
   "rows": 58993,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 31750
+  "explicit_zero_status": 31750,
+  "open_loans": 53151,
+  "open_balance": 1157977856.56
  },
  {
   "month": "2025-01",
@@ -105,7 +138,9 @@
   "total_abs_gap": 0.0,
   "rows": 57796,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 30258
+  "explicit_zero_status": 30258,
+  "open_loans": 51476,
+  "open_balance": 1112303969.93
  },
  {
   "month": "2025-02",
@@ -114,7 +149,9 @@
   "total_abs_gap": 0.0,
   "rows": 56827,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 31193
+  "explicit_zero_status": 31193,
+  "open_loans": 49742,
+  "open_balance": 1067675409.06
  },
  {
   "month": "2025-03",
@@ -123,7 +160,9 @@
   "total_abs_gap": 0.0,
   "rows": 55726,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 29786
+  "explicit_zero_status": 29786,
+  "open_loans": 47972,
+  "open_balance": 1023316306.71
  },
  {
   "month": "2025-04",
@@ -132,7 +171,9 @@
   "total_abs_gap": 0.0,
   "rows": 53981,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 26906
+  "explicit_zero_status": 26906,
+  "open_loans": 46216,
+  "open_balance": 981818055.64
  },
  {
   "month": "2025-05",
@@ -141,7 +182,9 @@
   "total_abs_gap": 0.0,
   "rows": 52787,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 25887
+  "explicit_zero_status": 25887,
+  "open_loans": 44463,
+  "open_balance": 940476020.65
  },
  {
   "month": "2025-06",
@@ -150,7 +193,9 @@
   "total_abs_gap": 0.0,
   "rows": 51623,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 24016
+  "explicit_zero_status": 24016,
+  "open_loans": 42772,
+  "open_balance": 901417687.19
  },
  {
   "month": "2025-07",
@@ -159,7 +204,9 @@
   "total_abs_gap": 0.0,
   "rows": 50471,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 22995
+  "explicit_zero_status": 22995,
+  "open_loans": 40982,
+  "open_balance": 861137981.68
  },
  {
   "month": "2025-08",
@@ -168,7 +215,9 @@
   "total_abs_gap": 0.0,
   "rows": 49198,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 22013
+  "explicit_zero_status": 22013,
+  "open_loans": 39232,
+  "open_balance": 821631993.08
  },
  {
   "month": "2025-09",
@@ -177,7 +226,9 @@
   "total_abs_gap": 0.0,
   "rows": 48098,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 20391
+  "explicit_zero_status": 20391,
+  "open_loans": 37652,
+  "open_balance": 786704191.42
  },
  {
   "month": "2025-10",
@@ -186,7 +237,9 @@
   "total_abs_gap": 0.0,
   "rows": 47101,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 19974
+  "explicit_zero_status": 19974,
+  "open_loans": 36157,
+  "open_balance": 751452002.29
  },
  {
   "month": "2025-11",
@@ -195,7 +248,9 @@
   "total_abs_gap": 0.0,
   "rows": 46163,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 18446
+  "explicit_zero_status": 18446,
+  "open_loans": 34881,
+  "open_balance": 721202342.27
  },
  {
   "month": "2025-12",
@@ -204,7 +259,9 @@
   "total_abs_gap": 0.0,
   "rows": 45412,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 17733
+  "explicit_zero_status": 17733,
+  "open_loans": 33552,
+  "open_balance": 688079850.06
  },
  {
   "month": "2026-01",
@@ -213,7 +270,9 @@
   "total_abs_gap": 0.0,
   "rows": 44509,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 17446
+  "explicit_zero_status": 17446,
+  "open_loans": 32412,
+  "open_balance": 659901811.01
  },
  {
   "month": "2026-02",
@@ -222,7 +281,9 @@
   "total_abs_gap": 0.0,
   "rows": 43859,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 18070
+  "explicit_zero_status": 18070,
+  "open_loans": 31214,
+  "open_balance": 630388924.37
  },
  {
   "month": "2026-03",
@@ -231,7 +292,9 @@
   "total_abs_gap": 0.0,
   "rows": 43103,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 18821
+  "explicit_zero_status": 18821,
+  "open_loans": 30083,
+  "open_balance": 602757222.92
  },
  {
   "month": "2026-04",
@@ -240,7 +303,9 @@
   "total_abs_gap": 0.0,
   "rows": 40435,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 16078
+  "explicit_zero_status": 16078,
+  "open_loans": 29074,
+  "open_balance": 577403646.54
  },
  {
   "month": "2026-05",
@@ -249,7 +314,9 @@
   "total_abs_gap": 0.0,
   "rows": 39752,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 15374
+  "explicit_zero_status": 15374,
+  "open_loans": 28061,
+  "open_balance": 551441084.03
  },
  {
   "month": "2026-06",
@@ -258,7 +325,9 @@
   "total_abs_gap": 0.0,
   "rows": 39074,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 14442
+  "explicit_zero_status": 14442,
+  "open_loans": 27067,
+  "open_balance": 527267536.39
  },
  {
   "month": "2026-07",
@@ -267,7 +336,9 @@
   "total_abs_gap": 0.0,
   "rows": 38374,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 15191
+  "explicit_zero_status": 15191,
+  "open_loans": 26007,
+  "open_balance": 500946727.45
  },
  {
   "month": "2026-08",
@@ -276,7 +347,9 @@
   "total_abs_gap": 0.0,
   "rows": 36754,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 13562
+  "explicit_zero_status": 13562,
+  "open_loans": 25113,
+  "open_balance": 477824946.51
  },
  {
   "month": "2026-09",
@@ -285,7 +358,9 @@
   "total_abs_gap": 0.0,
   "rows": 36214,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 12882
+  "explicit_zero_status": 12882,
+  "open_loans": 24190,
+  "open_balance": 454941736.57
  },
  {
   "month": "2026-10",
@@ -294,7 +369,9 @@
   "total_abs_gap": 0.0,
   "rows": 35617,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 12803
+  "explicit_zero_status": 12803,
+  "open_loans": 23356,
+  "open_balance": 433357624.36
  },
  {
   "month": "2026-11",
@@ -303,6 +380,8 @@
   "total_abs_gap": 0.0,
   "rows": 35084,
   "status_omitted_set_to_0": 0,
-  "explicit_zero_status": 11899
+  "explicit_zero_status": 11899,
+  "open_loans": 22613,
+  "open_balance": 414166570.8
  }
 ]

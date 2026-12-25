@@ -526,7 +526,11 @@
   },
   "eligible": 6291,
   "outcomes": {
-   "labelled (sealed)": 6291
+   "30+ next month": 1255,
+   "charged off": 7,
+   "paid off": 125,
+   "repossessed": 17,
+   "under 30 next month": 4887
   },
   "missing_share": 0.0,
   "missing_flag": false
@@ -542,7 +546,11 @@
   },
   "eligible": 7000,
   "outcomes": {
-   "labelled (sealed)": 7000
+   "30+ next month": 1591,
+   "charged off": 9,
+   "paid off": 135,
+   "repossessed": 23,
+   "under 30 next month": 5242
   },
   "missing_share": 0.0,
   "missing_flag": false
@@ -559,7 +567,11 @@
   },
   "eligible": 6815,
   "outcomes": {
-   "labelled (sealed)": 6815
+   "30+ next month": 1506,
+   "charged off": 9,
+   "paid off": 126,
+   "repossessed": 22,
+   "under 30 next month": 5152
   },
   "missing_share": 0.0,
   "missing_flag": false
@@ -575,7 +587,11 @@
   },
   "eligible": 6603,
   "outcomes": {
-   "labelled (sealed)": 6603
+   "30+ next month": 1548,
+   "charged off": 7,
+   "paid off": 144,
+   "repossessed": 28,
+   "under 30 next month": 4876
   },
   "missing_share": 0.0,
   "missing_flag": false
@@ -591,8 +607,12 @@
   },
   "eligible": 6489,
   "outcomes": {
-   "labelled (sealed)": 6488,
-   "repurchased": 1
+   "30+ next month": 1326,
+   "charged off": 7,
+   "paid off": 134,
+   "repossessed": 30,
+   "repurchased": 1,
+   "under 30 next month": 4991
   },
   "missing_share": 0.0,
   "missing_flag": false
@@ -609,7 +629,11 @@
   },
   "eligible": 5964,
   "outcomes": {
-   "labelled (sealed)": 5964
+   "30+ next month": 1326,
+   "charged off": 12,
+   "paid off": 99,
+   "repossessed": 18,
+   "under 30 next month": 4509
   },
   "missing_share": 0.0,
   "missing_flag": false
@@ -625,7 +649,11 @@
   },
   "eligible": 5810,
   "outcomes": {
-   "labelled (sealed)": 5810
+   "30+ next month": 1354,
+   "charged off": 10,
+   "paid off": 101,
+   "repossessed": 16,
+   "under 30 next month": 4329
   },
   "missing_share": 0.0,
   "missing_flag": false
@@ -641,8 +669,12 @@
   },
   "eligible": 5755,
   "outcomes": {
-   "labelled (sealed)": 5754,
-   "missing next month": 1
+   "30+ next month": 1135,
+   "charged off": 14,
+   "missing next month": 1,
+   "paid off": 98,
+   "repossessed": 13,
+   "under 30 next month": 4494
   },
   "missing_share": 0.0002,
   "missing_flag": false
@@ -658,7 +690,11 @@
   },
   "eligible": 5336,
   "outcomes": {
-   "labelled (sealed)": 5336
+   "30+ next month": 1234,
+   "charged off": 7,
+   "paid off": 62,
+   "repossessed": 13,
+   "under 30 next month": 4020
   },
   "missing_share": 0.0,
   "missing_flag": false
