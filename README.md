@@ -10,7 +10,7 @@ On the last day of the month a collections team has a few thousand accounts 1 to
 
 ## Data
 
-SEC EDGAR Form ABS-EE, Exhibit 102 asset-level files for Drive Auto Receivables Trust 2024-1 (CIK 0002009921, sponsor Santander Consumer USA). There are 35 monthly reports, 31 Jan 2024 to 30 Nov 2026, listed in [`config/filings.csv`](config/filings.csv) and hashed in [`config/manifest.csv`](config/manifest.csv). The raw XML (about 6.5 GB) and all row-level tables stay outside the repo; only aggregates are committed. See [`docs/DATA_CARD.md`](docs/DATA_CARD.md).
+SEC EDGAR Form ABS-EE, Exhibit 102 asset-level files for Drive Auto Receivables Trust 2024-1 (CIK 0002009921, sponsor Santander Consumer USA). There are 35 monthly reports, 31 Jan 2024 to 30 Nov 2026, listed in [`config/filings.csv`](config/filings.csv) and hashed in [`config/manifest.csv`](config/manifest.csv). The raw XML (6.64 GB) and all row-level tables stay outside the repo; only aggregates are committed. See [`docs/DATA_CARD.md`](docs/DATA_CARD.md).
 
 ## Rebuild
 
