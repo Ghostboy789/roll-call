@@ -6,3 +6,4 @@ data/
 *.xml
 *.parquet
 *.duckdb
+!tests/fixtures/*.xml
