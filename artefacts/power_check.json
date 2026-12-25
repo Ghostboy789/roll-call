@@ -1,0 +1,49 @@
+{
+ "fit_months": "2024-07 to 2024-12",
+ "scored_months": [
+  "2025-01",
+  "2025-02",
+  "2025-03",
+  "2025-04",
+  "2025-05",
+  "2025-06",
+  "2025-08",
+  "2025-09",
+  "2025-10",
+  "2025-11",
+  "2025-12"
+ ],
+ "untuned_model_capture_minus_best_rule": {
+  "2025-01": 15.211,
+  "2025-02": 19.039,
+  "2025-03": 13.753,
+  "2025-04": 16.884,
+  "2025-05": 15.189,
+  "2025-06": 13.367,
+  "2025-08": 12.877,
+  "2025-09": 15.36,
+  "2025-10": 11.397,
+  "2025-11": 14.689,
+  "2025-12": 13.328
+ },
+ "best_rule_on_scored_months": "balance",
+ "rule_capture_on_scored_months": {
+  "dpd": 29.496161347194946,
+  "balance": 40.76451322558516,
+  "dpd_x_balance": 37.9071257708966
+ },
+ "sd_monthly_difference": 2.081,
+ "expected_t_halfwidth": 1.599,
+ "validation_rows": 42985,
+ "jan_2026_eligible": 7404,
+ "expected_test_rows": 66636,
+ "validation_cluster_interval": [
+  12.36,
+  14.786
+ ],
+ "expected_cluster_halfwidth": 0.974,
+ "expected_wider_halfwidth": 1.599,
+ "limit": 3.0,
+ "floor_reachable_at_plus_5": true,
+ "lower_end_if_true_effect_is_5": 3.401
+}
