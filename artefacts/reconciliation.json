@@ -1,0 +1,308 @@
+[
+ {
+  "month": "2024-02",
+  "continuing": 68196,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 68196,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 52196
+ },
+ {
+  "month": "2024-03",
+  "continuing": 67554,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 67556,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 49559
+ },
+ {
+  "month": "2024-04",
+  "continuing": 66822,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 66862,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 45709
+ },
+ {
+  "month": "2024-05",
+  "continuing": 65916,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 66036,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 43868
+ },
+ {
+  "month": "2024-06",
+  "continuing": 64696,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 65072,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 40618
+ },
+ {
+  "month": "2024-07",
+  "continuing": 63224,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 63944,
+  "status_omitted_set_to_0": 37825,
+  "explicit_zero_status": 0
+ },
+ {
+  "month": "2024-08",
+  "continuing": 61586,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 62825,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 37557
+ },
+ {
+  "month": "2024-09",
+  "continuing": 59878,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 61866,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 35131
+ },
+ {
+  "month": "2024-10",
+  "continuing": 58190,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 60963,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 34708
+ },
+ {
+  "month": "2024-11",
+  "continuing": 56447,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 59915,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 33232
+ },
+ {
+  "month": "2024-12",
+  "continuing": 54810,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 58993,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 31750
+ },
+ {
+  "month": "2025-01",
+  "continuing": 53153,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 57796,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 30258
+ },
+ {
+  "month": "2025-02",
+  "continuing": 51480,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 56827,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 31193
+ },
+ {
+  "month": "2025-03",
+  "continuing": 49746,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 55726,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 29786
+ },
+ {
+  "month": "2025-04",
+  "continuing": 47975,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 53981,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 26906
+ },
+ {
+  "month": "2025-05",
+  "continuing": 46218,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 52787,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 25887
+ },
+ {
+  "month": "2025-06",
+  "continuing": 44469,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 51623,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 24016
+ },
+ {
+  "month": "2025-07",
+  "continuing": 42776,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 50471,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 22995
+ },
+ {
+  "month": "2025-08",
+  "continuing": 40985,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 49198,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 22013
+ },
+ {
+  "month": "2025-09",
+  "continuing": 39240,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 48098,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 20391
+ },
+ {
+  "month": "2025-10",
+  "continuing": 37663,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 47101,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 19974
+ },
+ {
+  "month": "2025-11",
+  "continuing": 36165,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 46163,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 18446
+ },
+ {
+  "month": "2025-12",
+  "continuing": 34891,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 45412,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 17733
+ },
+ {
+  "month": "2026-01",
+  "continuing": 33559,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 44509,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 17446
+ },
+ {
+  "month": "2026-02",
+  "continuing": 32414,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 43859,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 18070
+ },
+ {
+  "month": "2026-03",
+  "continuing": 31221,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 43103,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 18821
+ },
+ {
+  "month": "2026-04",
+  "continuing": 30089,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 40435,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 16078
+ },
+ {
+  "month": "2026-05",
+  "continuing": 29080,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 39752,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 15374
+ },
+ {
+  "month": "2026-06",
+  "continuing": 28067,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 39074,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 14442
+ },
+ {
+  "month": "2026-07",
+  "continuing": 27073,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 38374,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 15191
+ },
+ {
+  "month": "2026-08",
+  "continuing": 26014,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 36754,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 13562
+ },
+ {
+  "month": "2026-09",
+  "continuing": 25118,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 36214,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 12882
+ },
+ {
+  "month": "2026-10",
+  "continuing": 24190,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 35617,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 12803
+ },
+ {
+  "month": "2026-11",
+  "continuing": 23358,
+  "off_by_more_than_1": 0,
+  "total_abs_gap": 0.0,
+  "rows": 35084,
+  "status_omitted_set_to_0": 0,
+  "explicit_zero_status": 11899
+ }
+]
