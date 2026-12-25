@@ -1,0 +1,108 @@
+{
+ "frozen_on": "2026-12-25",
+ "model_sha256": "16c05a0cefeac425f40b1b85553be3089243cafbb575bf956bc6d01112559635",
+ "settings": {
+  "num_leaves": 31,
+  "learning_rate": 0.03,
+  "min_child_samples": 400,
+  "n_estimators": 400,
+  "subsample": 0.8,
+  "subsample_freq": 1,
+  "colsample_bytree": 0.8
+ },
+ "comparator": "balance",
+ "comparator_name": "sorting by balance",
+ "validation_capture_rules": {
+  "dpd": 28.948226547359663,
+  "balance": 40.63010476608798,
+  "dpd_x_balance": 37.21948844985923
+ },
+ "validation_capture_grid": [
+  {
+   "num_leaves": 15,
+   "learning_rate": 0.03,
+   "min_child_samples": 100,
+   "val_capture": 54.46236943213695
+  },
+  {
+   "num_leaves": 15,
+   "learning_rate": 0.03,
+   "min_child_samples": 400,
+   "val_capture": 54.61375522647466
+  },
+  {
+   "num_leaves": 15,
+   "learning_rate": 0.1,
+   "min_child_samples": 100,
+   "val_capture": 54.4744764954816
+  },
+  {
+   "num_leaves": 15,
+   "learning_rate": 0.1,
+   "min_child_samples": 400,
+   "val_capture": 54.20425903512522
+  },
+  {
+   "num_leaves": 31,
+   "learning_rate": 0.03,
+   "min_child_samples": 100,
+   "val_capture": 54.562745339011755
+  },
+  {
+   "num_leaves": 31,
+   "learning_rate": 0.03,
+   "min_child_samples": 400,
+   "val_capture": 54.65813793595628
+  },
+  {
+   "num_leaves": 31,
+   "learning_rate": 0.1,
+   "min_child_samples": 100,
+   "val_capture": 53.791971105524404
+  },
+  {
+   "num_leaves": 31,
+   "learning_rate": 0.1,
+   "min_child_samples": 400,
+   "val_capture": 54.234996389487435
+  },
+  {
+   "num_leaves": 63,
+   "learning_rate": 0.03,
+   "min_child_samples": 100,
+   "val_capture": 54.5550858219124
+  },
+  {
+   "num_leaves": 63,
+   "learning_rate": 0.03,
+   "min_child_samples": 400,
+   "val_capture": 54.42634367803328
+  },
+  {
+   "num_leaves": 63,
+   "learning_rate": 0.1,
+   "min_child_samples": 100,
+   "val_capture": 53.32316061679042
+  },
+  {
+   "num_leaves": 63,
+   "learning_rate": 0.1,
+   "min_child_samples": 400,
+   "val_capture": 53.34008797101476
+  }
+ ],
+ "validation_capture_candidate": 54.65813793595628,
+ "validation_capture_scorecard": 51.64408702271537,
+ "scorecard_coefficients": {
+  "dpd": 0.1676348978271803,
+  "dpd_prev": 0.0323698766911576,
+  "n_30plus_6m": 0.5052170212236797,
+  "paid_to_sched": -0.014118132010795984,
+  "credit_score": -0.011962483504844364,
+  "pti": 0.05825440105332023
+ },
+ "train_rows": 147499,
+ "validation_rows": 42985,
+ "test_rows": 56063,
+ "test_queue_sha256": "27a9a8b80862422ac731f22f718ab4d7a8899c7e1e1601413167c6a8aed1bfe1"
+}
