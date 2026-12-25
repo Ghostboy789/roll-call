@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roll Call: method</title>
+<meta name="description" content="Pre-registered design, split, leakage guards and limits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead"><a class="mark" href="index.html">Roll Call</a><nav><a href="index.html">Result</a><a href="monitoring.html">Monitoring</a><a href="method.html" aria-current="page">Method</a></nav></header>
+<main>
+
+<section class="hero">
+<p class="kicker">Method · registered in <a href="https://github.com/Ghostboy789/roll-call/blob/main/ANALYSIS_PLAN.md">ANALYSIS_PLAN.md</a>
+before any loan file was read</p>
+<h1>How the test was set up</h1>
+</section>
+<section class="prose">
+<h2>Unit, outcome, metric</h2>
+<p>A loan-month is a loan 1 to 29 days past due at the end of month <i>t</i>, still open: no zero-balance code yet
+and a balance above zero. Charged-off and paid-off loans stay in every later file, so this filter runs every month.
+It <b>rolls</b> if at the end of <i>t</i>+1 it is 30+ days past due, charged off or repossessed. Paid off counts as
+not rolled; repurchased loans and loans missing from the next file are dropped and counted.</p>
+<p>Each month the bucket is sorted and the top 25% of accounts are "called". Capture is the share of rolled balance
+(balance at the end of <i>t</i>) that sits inside that quarter, pooled over months as a ratio of sums.</p>
+<h2>Rankings</h2>
+<p>Three simple rules: days past due (ties by balance), balance, and days past due × balance. The strongest on
+validation months became the comparator: <b>sorting by balance</b>. The candidate is LightGBM predicting
+roll probability <i>p</i>, with monotone constraints on days past due and past delinquency counts, ranked by
+<i>p</i> × balance. Settings picked on validation from a grid of 12: 31 leaves, learning rate
+0.03, at least 400 rows per leaf, 400 trees. A six-variable
+logistic scorecard is reported beside it.</p>
+<h2>Split by observation month</h2>
+<table><thead><tr><th>Set</th><th>Months</th><th>Loan-months</th><th>Rolled</th></tr></thead>
+<tbody><tr><td>train</td><td>12</td><td>147,502</td><td>29,639</td></tr><tr><td>validation</td><td>5</td><td>42,985</td><td>10,044</td></tr><tr><td>test</td><td>9</td><td>56,063</td><td>sealed at freeze</td></tr></tbody></table>
+<p class="note">Burn-in Jan to Jun 2024 (features only), train Jul 2024 to Jun 2025, gap Jul 2025, validation Aug to
+Dec 2025, gap Jan 2026, test Feb to Oct 2026 with outcomes to Nov 2026. Test labels stayed sealed until
+<code>frozen.json</code> held the model hash and a hash of the test queue.</p>
+<h2>Pass rule and intervals</h2>
+<p>PASS needs the score to catch at least 5.0 points more rolled balance than the comparator, and the lower end of
+the wider of two 95% intervals above +2.0: a t-interval on the nine monthly differences, and a loan-cluster
+bootstrap (2,000 draws, seed 2024) that resamples loans with all their months and redoes the cut each month.
+Result: +13.4 points, interval +11.8 to +15.0
+(t interval): <b>PASS</b>.</p>
+<h2>Power check, before the freeze</h2>
+<p>From train and validation months only, the expected half-width of the wider interval over nine test months was
+1.6 points (t-interval 1.6, loan-cluster
+1.0). So a true +5 effect would usually clear the +2.0 floor.</p>
+<h2>Amendments before any outcome was read</h2>
+<p>Two dated amendments sit at the end of the plan; neither changes a frozen number. First, an eligible loan whose
+next-month outcome is dropped (repurchased, or missing from the next file) stays in the queue and counts as not
+rolled. Second, the Jul 2024 file leaves out the delinquency status when it is zero, so an open loan with no status
+counts as current.</p>
+<h2>Leakage guards</h2>
+<ul><li>Features for month <i>t</i> use files dated up to <i>t</i> only; a test scrambles every later month and checks
+that no feature moves.</li><li>Outcome fields are read only in the outcomes module; a test fails the build if the
+feature code names them.</li><li>One-month gaps between train, validation and test.</li><li>The state encoding is
+fitted on train months only.</li><li>The test result file cannot be overwritten.</li><li>No outside macro data.</li>
+</ul>
+<h2>Limits</h2>
+<p>Not a call-effect model. One pool, one servicer (servicing moved from Santander Consumer to Santander Bank on
+1 Apr 2025, inside the train window). US borrowers: Indian vehicle finance leans on field and cash collection, so the
+buckets map to RBI's SMA-0 and SMA-1 but the numbers need not carry over. Extensions and modifications can reset days
+past due.</p>
+<h2>Artefacts</h2>
+<ul class="files"><li><a href="data/holdout_result.json">holdout_result.json</a></li><li><a href="data/frozen.json">frozen.json</a></li><li><a href="data/power_check.json">power_check.json</a></li><li><a href="data/monitoring.json">monitoring.json</a></li><li><a href="data/eligibility.json">eligibility.json</a></li><li><a href="data/split_counts.json">split_counts.json</a></li><li><a href="data/baseline_validation.json">baseline_validation.json</a></li><li><a href="data/reconciliation.json">reconciliation.json</a></li><li><a href="data/data_summary.json">data_summary.json</a></li><li><a href="data/parse_log.json">parse_log.json</a></li></ul>
+</section>
+</main>
+<footer>
+<p>Data: SEC EDGAR Form ABS-EE, Exhibit 102 asset-level files for Drive Auto Receivables Trust 2024-1
+(<a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002009921&type=ABS-EE">CIK 0002009921</a>), 35 monthly reports, Jan 2024 to Nov 2026. Public record; only aggregates
+are published here. Filings arrive about 15 days after month end, so a real team would use its own month-end data.</p>
+<p>By Medhansh Shekhawat · <a href="https://github.com/Ghostboy789/roll-call">GitHub</a> ·
+<a href="https://www.linkedin.com/in/medhansh-shekhawat">LinkedIn</a> · Portfolio analysis, not advice.</p>
+</footer>
+</body>
+</html>
