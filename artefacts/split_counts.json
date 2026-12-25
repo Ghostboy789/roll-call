@@ -1,0 +1,58 @@
+{
+ "after": {
+  "months": 1,
+  "rows": 5356,
+  "labelled": 0,
+  "rolled": null,
+  "roll_rate": null,
+  "rolled_balance": null
+ },
+ "burn_in": {
+  "months": 6,
+  "rows": 82569,
+  "labelled": 82548,
+  "rolled": 15708,
+  "roll_rate": 0.1903,
+  "rolled_balance": 367705580.45
+ },
+ "gap1": {
+  "months": 1,
+  "rows": 9821,
+  "labelled": 9821,
+  "rolled": 2123,
+  "roll_rate": 0.2162,
+  "rolled_balance": 43518710.09
+ },
+ "gap2": {
+  "months": 1,
+  "rows": 7404,
+  "labelled": 7404,
+  "rolled": 1709,
+  "roll_rate": 0.2308,
+  "rolled_balance": 34653027.11
+ },
+ "test": {
+  "months": 9,
+  "rows": 56063,
+  "labelled": 0,
+  "rolled": null,
+  "roll_rate": null,
+  "rolled_balance": null
+ },
+ "train": {
+  "months": 12,
+  "rows": 147502,
+  "labelled": 147499,
+  "rolled": 29639,
+  "roll_rate": 0.2009,
+  "rolled_balance": 657918510.12
+ },
+ "validation": {
+  "months": 5,
+  "rows": 42985,
+  "labelled": 42985,
+  "rolled": 10044,
+  "roll_rate": 0.2337,
+  "rolled_balance": 206031134.8
+ }
+}
