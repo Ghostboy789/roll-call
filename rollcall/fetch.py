@@ -5,13 +5,16 @@ environment variable and is never written to the repo.
 """
 import csv
 import hashlib
+import http.client
 import itertools
 import json
 import os
 import sys
+import threading
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -21,7 +24,8 @@ CIK = "0002009921"
 SUBMISSIONS = f"https://data.sec.gov/submissions/CIK{CIK}.json"
 ARCHIVE = f"https://www.sec.gov/Archives/edgar/data/{int(CIK)}"
 MAX_PER_SECOND = 5
-RETRIES = 5
+RETRIES = 8
+STREAMS = 3  # parallel file downloads; the request rate above is shared
 
 
 class Client:
@@ -31,20 +35,22 @@ class Client:
             raise SystemExit("Set SEC_USER_AGENT to 'name contact@address' (the SEC requires a contact).")
         self.opener, self.sleep, self.clock = opener, sleep, clock
         self.last = None
+        self.lock = threading.Lock()
 
     def _wait(self):
-        if self.last is not None:
-            gap = 1 / MAX_PER_SECOND - (self.clock() - self.last)
-            if gap > 0:
-                self.sleep(gap)
-        self.last = self.clock()
+        with self.lock:  # one shared request rate across download threads
+            if self.last is not None:
+                gap = 1 / MAX_PER_SECOND - (self.clock() - self.last)
+                if gap > 0:
+                    self.sleep(gap)
+            self.last = self.clock()
 
     def open(self, url):
         """Response for url, retrying 429, 5xx and network errors with backoff."""
         for attempt in range(RETRIES):
             self._wait()
             try:
-                return self.opener(urllib.request.Request(url, headers={"User-Agent": self.ua}), timeout=120)
+                return self.opener(urllib.request.Request(url, headers={"User-Agent": self.ua}), timeout=45)
             except urllib.error.HTTPError as e:
                 if e.code != 429 and e.code < 500:
                     raise
@@ -74,7 +80,7 @@ class Client:
                     raise OSError(f"size {part.stat().st_size} != listed {size}")
                 part.replace(dest)
                 return h.hexdigest()
-            except (OSError, urllib.error.URLError) as e:
+            except (OSError, urllib.error.URLError, http.client.HTTPException, ValueError) as e:
                 err = e
                 self.sleep(min(60, 2 ** (attempt + 1)))
         raise RuntimeError(f"gave up on {url}: {err}")
@@ -137,24 +143,30 @@ def read_csv(path):
         return list(csv.DictReader(f))
 
 
-def fetch_all(client, raw_dir):
+def fetch_all(client, raw_dir, streams=STREAMS):
     """Download every Exhibit 102 file not already present with the listed size and manifest hash."""
     raw_dir = Path(raw_dir)
     raw_dir.mkdir(parents=True, exist_ok=True)
     done = {r["accession"]: r for r in read_csv(MANIFEST)} if MANIFEST.exists() else {}
-    for r in read_csv(FILINGS):
+    lock = threading.Lock()
+
+    def one(r):
         dest = raw_dir / f"{r['report_date'][:7]}.xml"
         size = int(r["ex102_bytes"])
         if r["accession"] in done and dest.exists() and dest.stat().st_size == size:
-            continue
+            return
         sha = client.download(f"{folder(r['accession'])}/{r['ex102']}", dest, size)
-        done[r["accession"]] = {"accession": r["accession"], "report_month": r["report_date"][:7],
-                                "bytes": size, "sha256": sha}
-        with open(MANIFEST, "w", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=["accession", "report_month", "bytes", "sha256"])
-            w.writeheader()
-            w.writerows(sorted(done.values(), key=lambda x: x["report_month"]))
-        print(f"{dest.name} {size:,} bytes {sha[:12]}", flush=True)
+        with lock:
+            done[r["accession"]] = {"accession": r["accession"], "report_month": r["report_date"][:7],
+                                    "bytes": size, "sha256": sha}
+            with open(MANIFEST, "w", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=["accession", "report_month", "bytes", "sha256"])
+                w.writeheader()
+                w.writerows(sorted(done.values(), key=lambda x: x["report_month"]))
+            print(f"{dest.name} {size:,} bytes {sha[:12]}", flush=True)
+
+    with ThreadPoolExecutor(streams) as pool:
+        list(pool.map(one, read_csv(FILINGS)))  # list() re-raises the first error
 
 
 if __name__ == "__main__":

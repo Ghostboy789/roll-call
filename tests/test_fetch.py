@@ -27,7 +27,7 @@ def make(responses, clock=None):
         r = responses.pop(0)
         if isinstance(r, Exception):
             raise r
-        return io.BytesIO(r)
+        return r if isinstance(r, io.BytesIO) else io.BytesIO(r)
 
     return fetch.Client("Test tester@example.com", opener, clock.sleep, clock), seen, clock
 
@@ -94,3 +94,15 @@ def test_month_checks():
         fetch.check_months([rows[0], rows[2]])
     with pytest.raises(ValueError, match="duplicate"):
         fetch.check_months([rows[0], rows[0]])
+
+
+def test_truncated_read_is_retried(tmp_path):
+    import http.client
+
+    class Broken(io.BytesIO):
+        def read(self, n=-1):
+            raise http.client.IncompleteRead(b"ab")
+
+    c, seen, _ = make([Broken(b""), b"abcdef"])
+    c.download("https://x/u", tmp_path / "x.xml", size=6)
+    assert (tmp_path / "x.xml").read_bytes() == b"abcdef" and len(seen) == 2
