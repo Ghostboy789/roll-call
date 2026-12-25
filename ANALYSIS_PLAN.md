@@ -165,4 +165,11 @@ If it passes, the front page says: "At 25% capacity the score caught __ points m
 
 ## Amendments
 
-None yet.
+### Amendment 1, 25 Dec 2026: clarification, no frozen number changes
+
+Written after a code review before the freeze, and before any train, validation or test outcome was read. Only burn-in files (Jan to Mar 2024) had been profiled.
+
+1. **Rows whose outcome is dropped stay in the queue.** The plan did not say how an eligible loan-month enters the queue when its *t*+1 outcome is dropped (repurchased, another zero-balance code, or missing from the *t*+1 file). Section 5 defines N_t as the eligible accounts, and section 3's eligibility uses month *t* only. So these rows stay in the bucket, are ranked, can take a call slot and count as not rolled: they add no rolled balance. Model and scorecard fitting leave them out, because those need a label. This applies to validation (comparator, grid), the power check and the test alike.
+2. **Completeness.** The freeze and the test refuse to run unless all 35 monthly files are present and the test covers all 9 months.
+3. **Opened once.** Test-month roll counts, roll-rate matrices and calibration appear in monitoring and counts only after `holdout_result.json` exists. The freeze refuses to run before `artefacts/power_check.json` exists.
+4. **Repossession with no delinquency status.** A *t*+1 row with repossessedIndicator true, no zero-balance code and no delinquency status counts as rolled, not as missing.
