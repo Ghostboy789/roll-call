@@ -1,0 +1,682 @@
+{
+ "2024-01": {
+  "rows": 68196,
+  "dropped": {
+   "30+ days past due": 366,
+   "current (0 days past due)": 55075
+  },
+  "eligible": 12755,
+  "outcomes": {
+   "30+ next month": 2275,
+   "paid off": 116,
+   "repossessed": 25,
+   "repurchased": 4,
+   "under 30 next month": 10335
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2024-02": {
+  "rows": 68196,
+  "dropped": {
+   "30+ days past due": 2833,
+   "current (0 days past due)": 51554,
+   "zero-balance code 1": 588,
+   "zero-balance code 3": 54
+  },
+  "eligible": 13167,
+  "outcomes": {
+   "30+ next month": 2278,
+   "charged off": 12,
+   "paid off": 132,
+   "repossessed": 50,
+   "repurchased": 10,
+   "under 30 next month": 10685
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2024-03": {
+  "rows": 67556,
+  "dropped": {
+   "30+ days past due": 4557,
+   "current (0 days past due)": 48871,
+   "zero balance, no code": 2,
+   "zero-balance code 1": 678,
+   "zero-balance code 3": 21,
+   "zero-balance code 4": 34
+  },
+  "eligible": 13393,
+  "outcomes": {
+   "30+ next month": 2552,
+   "charged off": 18,
+   "paid off": 154,
+   "repossessed": 33,
+   "repurchased": 5,
+   "under 30 next month": 10631
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2024-04": {
+  "rows": 66862,
+  "dropped": {
+   "30+ days past due": 6369,
+   "current (0 days past due)": 44908,
+   "zero balance, no code": 2,
+   "zero-balance code 1": 797,
+   "zero-balance code 3": 36,
+   "zero-balance code 4": 113
+  },
+  "eligible": 14637,
+  "outcomes": {
+   "30+ next month": 2637,
+   "charged off": 17,
+   "paid off": 172,
+   "repossessed": 58,
+   "repurchased": 2,
+   "under 30 next month": 11751
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2024-05": {
+  "rows": 66036,
+  "dropped": {
+   "30+ days past due": 7656,
+   "current (0 days past due)": 43035,
+   "zero balance, no code": 4,
+   "zero-balance code 1": 825,
+   "zero-balance code 3": 145,
+   "zero-balance code 4": 370
+  },
+  "eligible": 14001,
+  "outcomes": {
+   "30+ next month": 2855,
+   "charged off": 22,
+   "paid off": 159,
+   "repossessed": 47,
+   "under 30 next month": 10918
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2024-06": {
+  "rows": 65072,
+  "dropped": {
+   "30+ days past due": 8797,
+   "current (0 days past due)": 39806,
+   "zero balance, no code": 6,
+   "zero-balance code 1": 806,
+   "zero-balance code 3": 330,
+   "zero-balance code 4": 711
+  },
+  "eligible": 14616,
+  "outcomes": {
+   "30+ next month": 2762,
+   "charged off": 30,
+   "paid off": 207,
+   "repossessed": 37,
+   "under 30 next month": 11580
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2024-07": {
+  "rows": 63944,
+  "dropped": {
+   "30+ days past due": 9506,
+   "current (0 days past due)": 37817,
+   "zero balance, no code": 5,
+   "zero-balance code 1": 961,
+   "zero-balance code 3": 164,
+   "zero-balance code 4": 1232
+  },
+  "eligible": 14259,
+  "outcomes": {
+   "30+ next month": 2556,
+   "charged off": 24,
+   "paid off": 180,
+   "repossessed": 30,
+   "under 30 next month": 11469
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2024-08": {
+  "rows": 62825,
+  "dropped": {
+   "30+ days past due": 9582,
+   "current (0 days past due)": 36580,
+   "zero balance, no code": 3,
+   "zero-balance code 1": 956,
+   "zero-balance code 3": 11,
+   "zero-balance code 4": 1980
+  },
+  "eligible": 13713,
+  "outcomes": {
+   "30+ next month": 2817,
+   "charged off": 22,
+   "paid off": 194,
+   "repossessed": 22,
+   "repurchased": 1,
+   "under 30 next month": 10657
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2024-09": {
+  "rows": 61866,
+  "dropped": {
+   "30+ days past due": 10066,
+   "current (0 days past due)": 34210,
+   "zero balance, no code": 4,
+   "zero-balance code 1": 896,
+   "zero-balance code 3": 5,
+   "zero-balance code 4": 2771
+  },
+  "eligible": 13914,
+  "outcomes": {
+   "30+ next month": 2592,
+   "charged off": 18,
+   "paid off": 234,
+   "repossessed": 39,
+   "under 30 next month": 11031
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2024-10": {
+  "rows": 60963,
+  "dropped": {
+   "30+ days past due": 9976,
+   "current (0 days past due)": 33621,
+   "zero balance, no code": 3,
+   "zero-balance code 1": 972,
+   "zero-balance code 3": 1,
+   "zero-balance code 4": 3541
+  },
+  "eligible": 12849,
+  "outcomes": {
+   "30+ next month": 2359,
+   "charged off": 13,
+   "paid off": 153,
+   "repossessed": 35,
+   "under 30 next month": 10289
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2024-11": {
+  "rows": 59915,
+  "dropped": {
+   "30+ days past due": 9637,
+   "current (0 days past due)": 32262,
+   "zero balance, no code": 5,
+   "zero-balance code 1": 909,
+   "zero-balance code 3": 3,
+   "zero-balance code 4": 4192
+  },
+  "eligible": 12907,
+  "outcomes": {
+   "30+ next month": 2694,
+   "charged off": 9,
+   "paid off": 199,
+   "repossessed": 28,
+   "under 30 next month": 9977
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2024-12": {
+  "rows": 58993,
+  "dropped": {
+   "30+ days past due": 9756,
+   "current (0 days past due)": 30504,
+   "zero balance, no code": 7,
+   "zero-balance code 1": 935,
+   "zero-balance code 4": 4900
+  },
+  "eligible": 12891,
+  "outcomes": {
+   "30+ next month": 2564,
+   "charged off": 16,
+   "missing next month": 1,
+   "paid off": 198,
+   "repossessed": 45,
+   "under 30 next month": 10067
+  },
+  "missing_share": 0.0001,
+  "missing_flag": false
+ },
+ "2025-01": {
+  "rows": 57796,
+  "dropped": {
+   "30+ days past due": 9618,
+   "current (0 days past due)": 29235,
+   "zero balance, no code": 6,
+   "zero-balance code 1": 942,
+   "zero-balance code 3": 2,
+   "zero-balance code 4": 5370
+  },
+  "eligible": 12623,
+  "outcomes": {
+   "30+ next month": 2344,
+   "charged off": 17,
+   "paid off": 227,
+   "repossessed": 31,
+   "under 30 next month": 10004
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2025-02": {
+  "rows": 56827,
+  "dropped": {
+   "30+ days past due": 9178,
+   "current (0 days past due)": 30010,
+   "zero balance, no code": 7,
+   "zero-balance code 1": 1068,
+   "zero-balance code 4": 6010
+  },
+  "eligible": 10554,
+  "outcomes": {
+   "30+ next month": 1899,
+   "charged off": 13,
+   "paid off": 207,
+   "repossessed": 32,
+   "under 30 next month": 8403
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2025-03": {
+  "rows": 55726,
+  "dropped": {
+   "30+ days past due": 8745,
+   "current (0 days past due)": 27939,
+   "zero balance, no code": 8,
+   "zero-balance code 1": 1197,
+   "zero-balance code 3": 1,
+   "zero-balance code 4": 6548
+  },
+  "eligible": 11288,
+  "outcomes": {
+   "30+ next month": 2326,
+   "charged off": 21,
+   "missing next month": 1,
+   "paid off": 250,
+   "repossessed": 29,
+   "under 30 next month": 8661
+  },
+  "missing_share": 0.0001,
+  "missing_flag": false
+ },
+ "2025-04": {
+  "rows": 53981,
+  "dropped": {
+   "30+ days past due": 9091,
+   "current (0 days past due)": 25631,
+   "zero balance, no code": 7,
+   "zero-balance code 1": 1163,
+   "zero-balance code 3": 1,
+   "zero-balance code 4": 6594
+  },
+  "eligible": 11494,
+  "outcomes": {
+   "30+ next month": 2331,
+   "charged off": 19,
+   "paid off": 261,
+   "repossessed": 29,
+   "under 30 next month": 8854
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2025-05": {
+  "rows": 52787,
+  "dropped": {
+   "30+ days past due": 9267,
+   "current (0 days past due)": 24630,
+   "zero balance, no code": 10,
+   "zero-balance code 1": 1131,
+   "zero-balance code 4": 7183
+  },
+  "eligible": 10566,
+  "outcomes": {
+   "30+ next month": 2327,
+   "charged off": 16,
+   "paid off": 255,
+   "repossessed": 20,
+   "under 30 next month": 7948
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2025-06": {
+  "rows": 51623,
+  "dropped": {
+   "30+ days past due": 9544,
+   "current (0 days past due)": 22784,
+   "zero balance, no code": 12,
+   "zero-balance code 1": 1095,
+   "zero-balance code 3": 1,
+   "zero-balance code 4": 7743
+  },
+  "eligible": 10444,
+  "outcomes": {
+   "30+ next month": 2253,
+   "charged off": 21,
+   "paid off": 255,
+   "repossessed": 28,
+   "under 30 next month": 7887
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2025-07": {
+  "rows": 50471,
+  "dropped": {
+   "30+ days past due": 9496,
+   "current (0 days past due)": 21665,
+   "zero balance, no code": 6,
+   "zero-balance code 1": 1111,
+   "zero-balance code 3": 2,
+   "zero-balance code 4": 8370
+  },
+  "eligible": 9821,
+  "outcomes": {
+   "30+ next month": 2081,
+   "charged off": 10,
+   "paid off": 242,
+   "repossessed": 32,
+   "under 30 next month": 7456
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2025-08": {
+  "rows": 49198,
+  "dropped": {
+   "30+ days past due": 9266,
+   "current (0 days past due)": 20831,
+   "zero balance, no code": 11,
+   "zero-balance code 1": 1051,
+   "zero-balance code 4": 8904
+  },
+  "eligible": 9135,
+  "outcomes": {
+   "30+ next month": 2145,
+   "charged off": 9,
+   "paid off": 211,
+   "repossessed": 25,
+   "under 30 next month": 6745
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2025-09": {
+  "rows": 48098,
+  "dropped": {
+   "30+ days past due": 9269,
+   "current (0 days past due)": 19320,
+   "zero balance, no code": 17,
+   "zero-balance code 1": 949,
+   "zero-balance code 4": 9480
+  },
+  "eligible": 9063,
+  "outcomes": {
+   "30+ next month": 1875,
+   "charged off": 18,
+   "paid off": 215,
+   "repossessed": 29,
+   "under 30 next month": 6926
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2025-10": {
+  "rows": 47101,
+  "dropped": {
+   "30+ days past due": 8814,
+   "current (0 days past due)": 18951,
+   "zero balance, no code": 13,
+   "zero-balance code 1": 879,
+   "zero-balance code 4": 10052
+  },
+  "eligible": 8392,
+  "outcomes": {
+   "30+ next month": 2045,
+   "charged off": 12,
+   "paid off": 145,
+   "repossessed": 27,
+   "under 30 next month": 6163
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2025-11": {
+  "rows": 46163,
+  "dropped": {
+   "30+ days past due": 8809,
+   "current (0 days past due)": 17625,
+   "zero balance, no code": 15,
+   "zero-balance code 1": 676,
+   "zero-balance code 4": 10591
+  },
+  "eligible": 8447,
+  "outcomes": {
+   "30+ next month": 2089,
+   "charged off": 19,
+   "paid off": 168,
+   "repossessed": 23,
+   "under 30 next month": 6148
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2025-12": {
+  "rows": 45412,
+  "dropped": {
+   "30+ days past due": 8852,
+   "current (0 days past due)": 16752,
+   "zero balance, no code": 12,
+   "zero-balance code 1": 711,
+   "zero-balance code 4": 11137
+  },
+  "eligible": 7948,
+  "outcomes": {
+   "30+ next month": 1697,
+   "charged off": 12,
+   "paid off": 134,
+   "repossessed": 19,
+   "under 30 next month": 6086
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2026-01": {
+  "rows": 44509,
+  "dropped": {
+   "30+ days past due": 8303,
+   "current (0 days past due)": 16705,
+   "zero balance, no code": 5,
+   "zero-balance code 1": 591,
+   "zero-balance code 4": 11501
+  },
+  "eligible": 7404,
+  "outcomes": {
+   "30+ next month": 1677,
+   "charged off": 11,
+   "paid off": 136,
+   "repossessed": 21,
+   "under 30 next month": 5559
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2026-02": {
+  "rows": 43859,
+  "dropped": {
+   "30+ days past due": 7726,
+   "current (0 days past due)": 17197,
+   "zero balance, no code": 16,
+   "zero-balance code 1": 651,
+   "zero-balance code 4": 11978
+  },
+  "eligible": 6291,
+  "outcomes": {
+   "labelled (sealed)": 6291
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2026-03": {
+  "rows": 43103,
+  "dropped": {
+   "30+ days past due": 7020,
+   "current (0 days past due)": 16063,
+   "zero balance, no code": 12,
+   "zero-balance code 1": 695,
+   "zero-balance code 4": 12313
+  },
+  "eligible": 7000,
+  "outcomes": {
+   "labelled (sealed)": 7000
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2026-04": {
+  "rows": 40435,
+  "dropped": {
+   "30+ days past due": 6952,
+   "current (0 days past due)": 15307,
+   "zero balance, no code": 12,
+   "zero-balance code 1": 612,
+   "zero-balance code 3": 1,
+   "zero-balance code 4": 10736
+  },
+  "eligible": 6815,
+  "outcomes": {
+   "labelled (sealed)": 6815
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2026-05": {
+  "rows": 39752,
+  "dropped": {
+   "30+ days past due": 6847,
+   "current (0 days past due)": 14611,
+   "zero balance, no code": 15,
+   "zero-balance code 1": 593,
+   "zero-balance code 4": 11083
+  },
+  "eligible": 6603,
+  "outcomes": {
+   "labelled (sealed)": 6603
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2026-06": {
+  "rows": 39074,
+  "dropped": {
+   "30+ days past due": 6918,
+   "current (0 days past due)": 13660,
+   "zero balance, no code": 16,
+   "zero-balance code 1": 609,
+   "zero-balance code 4": 11382
+  },
+  "eligible": 6489,
+  "outcomes": {
+   "labelled (sealed)": 6488,
+   "repurchased": 1
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2026-07": {
+  "rows": 38374,
+  "dropped": {
+   "30+ days past due": 6553,
+   "current (0 days past due)": 13490,
+   "zero balance, no code": 10,
+   "zero-balance code 1": 567,
+   "zero-balance code 3": 1,
+   "zero-balance code 4": 11789
+  },
+  "eligible": 5964,
+  "outcomes": {
+   "labelled (sealed)": 5964
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2026-08": {
+  "rows": 36754,
+  "dropped": {
+   "30+ days past due": 6364,
+   "current (0 days past due)": 12939,
+   "zero balance, no code": 8,
+   "zero-balance code 1": 455,
+   "zero-balance code 4": 11178
+  },
+  "eligible": 5810,
+  "outcomes": {
+   "labelled (sealed)": 5810
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2026-09": {
+  "rows": 36214,
+  "dropped": {
+   "30+ days past due": 6232,
+   "current (0 days past due)": 12203,
+   "zero balance, no code": 11,
+   "zero-balance code 1": 505,
+   "zero-balance code 4": 11508
+  },
+  "eligible": 5755,
+  "outcomes": {
+   "labelled (sealed)": 5754,
+   "missing next month": 1
+  },
+  "missing_share": 0.0002,
+  "missing_flag": false
+ },
+ "2026-10": {
+  "rows": 35617,
+  "dropped": {
+   "30+ days past due": 5833,
+   "current (0 days past due)": 12187,
+   "zero balance, no code": 8,
+   "zero-balance code 1": 444,
+   "zero-balance code 4": 11809
+  },
+  "eligible": 5336,
+  "outcomes": {
+   "labelled (sealed)": 5336
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ },
+ "2026-11": {
+  "rows": 35084,
+  "dropped": {
+   "30+ days past due": 5904,
+   "current (0 days past due)": 11353,
+   "zero balance, no code": 13,
+   "zero-balance code 1": 384,
+   "zero-balance code 4": 12074
+  },
+  "eligible": 5356,
+  "outcomes": {
+   "no next file": 5356
+  },
+  "missing_share": 0.0,
+  "missing_flag": false
+ }
+}
