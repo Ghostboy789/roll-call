@@ -1,0 +1,527 @@
+{
+ "2024-01": {
+  "rows": 68196,
+  "report_months": [
+   "2024-01"
+  ],
+  "fields_seen": 56,
+  "required_present": {
+   "originationDate": 68196,
+   "originalLoanAmount": 68196,
+   "vehicleValueAmount": 68196,
+   "vehicleNewUsedCode": 68196,
+   "reportingPeriodActualEndBalanceAmount": 68196
+  },
+  "peak_rss_mb": 220
+ },
+ "2024-02": {
+  "rows": 68196,
+  "report_months": [
+   "2024-02"
+  ],
+  "fields_seen": 61,
+  "required_present": {
+   "originationDate": 68196,
+   "originalLoanAmount": 68196,
+   "vehicleValueAmount": 68196,
+   "vehicleNewUsedCode": 68196,
+   "reportingPeriodActualEndBalanceAmount": 68196
+  },
+  "peak_rss_mb": 223
+ },
+ "2024-03": {
+  "rows": 67556,
+  "report_months": [
+   "2024-03"
+  ],
+  "fields_seen": 61,
+  "required_present": {
+   "originationDate": 67556,
+   "originalLoanAmount": 67556,
+   "vehicleValueAmount": 67556,
+   "vehicleNewUsedCode": 67556,
+   "reportingPeriodActualEndBalanceAmount": 67556
+  },
+  "peak_rss_mb": 235
+ },
+ "2024-04": {
+  "rows": 66862,
+  "report_months": [
+   "2024-04"
+  ],
+  "fields_seen": 61,
+  "required_present": {
+   "originationDate": 66862,
+   "originalLoanAmount": 66862,
+   "vehicleValueAmount": 66862,
+   "vehicleNewUsedCode": 66862,
+   "reportingPeriodActualEndBalanceAmount": 66862
+  },
+  "peak_rss_mb": 235
+ },
+ "2024-05": {
+  "rows": 66036,
+  "report_months": [
+   "2024-05"
+  ],
+  "fields_seen": 60,
+  "required_present": {
+   "originationDate": 66036,
+   "originalLoanAmount": 66036,
+   "vehicleValueAmount": 66036,
+   "vehicleNewUsedCode": 66036,
+   "reportingPeriodActualEndBalanceAmount": 66036
+  },
+  "peak_rss_mb": 235
+ },
+ "2024-06": {
+  "rows": 65072,
+  "report_months": [
+   "2024-06"
+  ],
+  "fields_seen": 61,
+  "required_present": {
+   "originationDate": 65072,
+   "originalLoanAmount": 65072,
+   "vehicleValueAmount": 65072,
+   "vehicleNewUsedCode": 65072,
+   "reportingPeriodActualEndBalanceAmount": 65072
+  },
+  "peak_rss_mb": 235
+ },
+ "2024-07": {
+  "rows": 63944,
+  "report_months": [
+   "2024-07"
+  ],
+  "fields_seen": 60,
+  "required_present": {
+   "originationDate": 63944,
+   "originalLoanAmount": 63944,
+   "vehicleValueAmount": 63944,
+   "vehicleNewUsedCode": 63944,
+   "reportingPeriodActualEndBalanceAmount": 63944
+  },
+  "peak_rss_mb": 237
+ },
+ "2024-08": {
+  "rows": 62825,
+  "report_months": [
+   "2024-08"
+  ],
+  "fields_seen": 61,
+  "required_present": {
+   "originationDate": 62825,
+   "originalLoanAmount": 62825,
+   "vehicleValueAmount": 62825,
+   "vehicleNewUsedCode": 62825,
+   "reportingPeriodActualEndBalanceAmount": 62825
+  },
+  "peak_rss_mb": 220
+ },
+ "2024-09": {
+  "rows": 61866,
+  "report_months": [
+   "2024-09"
+  ],
+  "fields_seen": 61,
+  "required_present": {
+   "originationDate": 61866,
+   "originalLoanAmount": 61866,
+   "vehicleValueAmount": 61866,
+   "vehicleNewUsedCode": 61866,
+   "reportingPeriodActualEndBalanceAmount": 61866
+  },
+  "peak_rss_mb": 232
+ },
+ "2024-10": {
+  "rows": 60963,
+  "report_months": [
+   "2024-10"
+  ],
+  "fields_seen": 61,
+  "required_present": {
+   "originationDate": 60963,
+   "originalLoanAmount": 60963,
+   "vehicleValueAmount": 60963,
+   "vehicleNewUsedCode": 60963,
+   "reportingPeriodActualEndBalanceAmount": 60963
+  },
+  "peak_rss_mb": 235
+ },
+ "2024-11": {
+  "rows": 59915,
+  "report_months": [
+   "2024-11"
+  ],
+  "fields_seen": 61,
+  "required_present": {
+   "originationDate": 59915,
+   "originalLoanAmount": 59915,
+   "vehicleValueAmount": 59915,
+   "vehicleNewUsedCode": 59915,
+   "reportingPeriodActualEndBalanceAmount": 59915
+  },
+  "peak_rss_mb": 213
+ },
+ "2024-12": {
+  "rows": 58993,
+  "report_months": [
+   "2024-12"
+  ],
+  "fields_seen": 61,
+  "required_present": {
+   "originationDate": 58993,
+   "originalLoanAmount": 58993,
+   "vehicleValueAmount": 58993,
+   "vehicleNewUsedCode": 58993,
+   "reportingPeriodActualEndBalanceAmount": 58993
+  },
+  "peak_rss_mb": 235
+ },
+ "2025-01": {
+  "rows": 57796,
+  "report_months": [
+   "2025-01"
+  ],
+  "fields_seen": 61,
+  "required_present": {
+   "originationDate": 57796,
+   "originalLoanAmount": 57796,
+   "vehicleValueAmount": 57796,
+   "vehicleNewUsedCode": 57796,
+   "reportingPeriodActualEndBalanceAmount": 57796
+  },
+  "peak_rss_mb": 235
+ },
+ "2025-02": {
+  "rows": 56827,
+  "report_months": [
+   "2025-02"
+  ],
+  "fields_seen": 61,
+  "required_present": {
+   "originationDate": 56827,
+   "originalLoanAmount": 56827,
+   "vehicleValueAmount": 56827,
+   "vehicleNewUsedCode": 56827,
+   "reportingPeriodActualEndBalanceAmount": 56827
+  },
+  "peak_rss_mb": 235
+ },
+ "2025-03": {
+  "rows": 55726,
+  "report_months": [
+   "2025-03"
+  ],
+  "fields_seen": 61,
+  "required_present": {
+   "originationDate": 55726,
+   "originalLoanAmount": 55726,
+   "vehicleValueAmount": 55726,
+   "vehicleNewUsedCode": 55726,
+   "reportingPeriodActualEndBalanceAmount": 55726
+  },
+  "peak_rss_mb": 235
+ },
+ "2025-04": {
+  "rows": 53981,
+  "report_months": [
+   "2025-04"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 53981,
+   "originalLoanAmount": 53981,
+   "vehicleValueAmount": 53981,
+   "vehicleNewUsedCode": 53981,
+   "reportingPeriodActualEndBalanceAmount": 53981
+  },
+  "peak_rss_mb": 235
+ },
+ "2025-05": {
+  "rows": 52787,
+  "report_months": [
+   "2025-05"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 52787,
+   "originalLoanAmount": 52787,
+   "vehicleValueAmount": 52787,
+   "vehicleNewUsedCode": 52787,
+   "reportingPeriodActualEndBalanceAmount": 52787
+  },
+  "peak_rss_mb": 217
+ },
+ "2025-06": {
+  "rows": 51623,
+  "report_months": [
+   "2025-06"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 51623,
+   "originalLoanAmount": 51623,
+   "vehicleValueAmount": 51623,
+   "vehicleNewUsedCode": 51623,
+   "reportingPeriodActualEndBalanceAmount": 51623
+  },
+  "peak_rss_mb": 218
+ },
+ "2025-07": {
+  "rows": 50471,
+  "report_months": [
+   "2025-07"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 50471,
+   "originalLoanAmount": 50471,
+   "vehicleValueAmount": 50471,
+   "vehicleNewUsedCode": 50471,
+   "reportingPeriodActualEndBalanceAmount": 50471
+  },
+  "peak_rss_mb": 221
+ },
+ "2025-08": {
+  "rows": 49198,
+  "report_months": [
+   "2025-08"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 49198,
+   "originalLoanAmount": 49198,
+   "vehicleValueAmount": 49198,
+   "vehicleNewUsedCode": 49198,
+   "reportingPeriodActualEndBalanceAmount": 49198
+  },
+  "peak_rss_mb": 221
+ },
+ "2025-09": {
+  "rows": 48098,
+  "report_months": [
+   "2025-09"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 48098,
+   "originalLoanAmount": 48098,
+   "vehicleValueAmount": 48098,
+   "vehicleNewUsedCode": 48098,
+   "reportingPeriodActualEndBalanceAmount": 48098
+  },
+  "peak_rss_mb": 224
+ },
+ "2025-10": {
+  "rows": 47101,
+  "report_months": [
+   "2025-10"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 47101,
+   "originalLoanAmount": 47101,
+   "vehicleValueAmount": 47101,
+   "vehicleNewUsedCode": 47101,
+   "reportingPeriodActualEndBalanceAmount": 47101
+  },
+  "peak_rss_mb": 226
+ },
+ "2025-11": {
+  "rows": 46163,
+  "report_months": [
+   "2025-11"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 46163,
+   "originalLoanAmount": 46163,
+   "vehicleValueAmount": 46163,
+   "vehicleNewUsedCode": 46163,
+   "reportingPeriodActualEndBalanceAmount": 46163
+  },
+  "peak_rss_mb": 226
+ },
+ "2025-12": {
+  "rows": 45412,
+  "report_months": [
+   "2025-12"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 45412,
+   "originalLoanAmount": 45412,
+   "vehicleValueAmount": 45412,
+   "vehicleNewUsedCode": 45412,
+   "reportingPeriodActualEndBalanceAmount": 45412
+  },
+  "peak_rss_mb": 226
+ },
+ "2026-01": {
+  "rows": 44509,
+  "report_months": [
+   "2026-01"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 44509,
+   "originalLoanAmount": 44509,
+   "vehicleValueAmount": 44509,
+   "vehicleNewUsedCode": 44509,
+   "reportingPeriodActualEndBalanceAmount": 44509
+  },
+  "peak_rss_mb": 226
+ },
+ "2026-02": {
+  "rows": 43859,
+  "report_months": [
+   "2026-02"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 43859,
+   "originalLoanAmount": 43859,
+   "vehicleValueAmount": 43859,
+   "vehicleNewUsedCode": 43859,
+   "reportingPeriodActualEndBalanceAmount": 43859
+  },
+  "peak_rss_mb": 226
+ },
+ "2026-03": {
+  "rows": 43103,
+  "report_months": [
+   "2026-03"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 43103,
+   "originalLoanAmount": 43103,
+   "vehicleValueAmount": 43103,
+   "vehicleNewUsedCode": 43103,
+   "reportingPeriodActualEndBalanceAmount": 43103
+  },
+  "peak_rss_mb": 226
+ },
+ "2026-04": {
+  "rows": 40435,
+  "report_months": [
+   "2026-04"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 40435,
+   "originalLoanAmount": 40435,
+   "vehicleValueAmount": 40435,
+   "vehicleNewUsedCode": 40435,
+   "reportingPeriodActualEndBalanceAmount": 40435
+  },
+  "peak_rss_mb": 226
+ },
+ "2026-05": {
+  "rows": 39752,
+  "report_months": [
+   "2026-05"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 39752,
+   "originalLoanAmount": 39752,
+   "vehicleValueAmount": 39752,
+   "vehicleNewUsedCode": 39752,
+   "reportingPeriodActualEndBalanceAmount": 39752
+  },
+  "peak_rss_mb": 226
+ },
+ "2026-06": {
+  "rows": 39074,
+  "report_months": [
+   "2026-06"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 39074,
+   "originalLoanAmount": 39074,
+   "vehicleValueAmount": 39074,
+   "vehicleNewUsedCode": 39074,
+   "reportingPeriodActualEndBalanceAmount": 39074
+  },
+  "peak_rss_mb": 226
+ },
+ "2026-07": {
+  "rows": 38374,
+  "report_months": [
+   "2026-07"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 38374,
+   "originalLoanAmount": 38374,
+   "vehicleValueAmount": 38374,
+   "vehicleNewUsedCode": 38374,
+   "reportingPeriodActualEndBalanceAmount": 38374
+  },
+  "peak_rss_mb": 226
+ },
+ "2026-08": {
+  "rows": 36754,
+  "report_months": [
+   "2026-08"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 36754,
+   "originalLoanAmount": 36754,
+   "vehicleValueAmount": 36754,
+   "vehicleNewUsedCode": 36754,
+   "reportingPeriodActualEndBalanceAmount": 36754
+  },
+  "peak_rss_mb": 226
+ },
+ "2026-09": {
+  "rows": 36214,
+  "report_months": [
+   "2026-09"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 36214,
+   "originalLoanAmount": 36214,
+   "vehicleValueAmount": 36214,
+   "vehicleNewUsedCode": 36214,
+   "reportingPeriodActualEndBalanceAmount": 36214
+  },
+  "peak_rss_mb": 226
+ },
+ "2026-10": {
+  "rows": 35617,
+  "report_months": [
+   "2026-10"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 35617,
+   "originalLoanAmount": 35617,
+   "vehicleValueAmount": 35617,
+   "vehicleNewUsedCode": 35617,
+   "reportingPeriodActualEndBalanceAmount": 35617
+  },
+  "peak_rss_mb": 226
+ },
+ "2026-11": {
+  "rows": 35084,
+  "report_months": [
+   "2026-11"
+  ],
+  "fields_seen": 62,
+  "required_present": {
+   "originationDate": 35084,
+   "originalLoanAmount": 35084,
+   "vehicleValueAmount": 35084,
+   "vehicleNewUsedCode": 35084,
+   "reportingPeriodActualEndBalanceAmount": 35084
+  },
+  "peak_rss_mb": 226
+ }
+}
