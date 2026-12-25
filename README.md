@@ -2,7 +2,7 @@
 
 A month-end collections queue for subprime auto loans 1 to 29 days past due, tested against simple sorting rules on real loan-level filings, with a monitoring pack beside it.
 
-**Result:** see [`artefacts/holdout_result.json`](artefacts/holdout_result.json) and [`docs/FINDINGS.md`](docs/FINDINGS.md). The test was run once, under the plan in [`ANALYSIS_PLAN.md`](ANALYSIS_PLAN.md), which was the first commit, before any loan file was read.
+**Result: PASS.** At 25% calling capacity the score caught 53.4% of the balance that rolled to 30+ days, against 40.0% for sorting by balance, the strongest simple rule on validation months: +13.4 points, 95% interval +11.8 to +15.0, in all nine test months (Feb to Oct 2026). Sorting by days past due caught 28.3%. The test was run once, under the plan in [`ANALYSIS_PLAN.md`](ANALYSIS_PLAN.md), which was the first commit, before any loan file was read. Details: [`docs/FINDINGS.md`](docs/FINDINGS.md), [`artefacts/holdout_result.json`](artefacts/holdout_result.json).
 
 ## The question
 
@@ -19,7 +19,7 @@ make env                                    # Python 3.12 venv with pinned packa
 export SEC_USER_AGENT="Your Name you@example.com"   # the SEC asks for a contact; never committed
 make filings download                       # 35 files, at most 5 requests a second
 make parse panel dataset                    # Parquet per month, panel, labels, features
-make power freeze                           # power check, then grid on validation and frozen.json
+make baseline power freeze                  # rules on validation, power check, grid and frozen.json
 make test-open                              # once: writes artefacts/holdout_result.json
 make monitor site                           # monitoring pack and the static site in site/
 make check                                  # ruff and the fixture tests
