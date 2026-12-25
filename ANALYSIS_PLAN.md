@@ -173,3 +173,7 @@ Written after a code review before the freeze, and before any train, validation 
 2. **Completeness.** The freeze and the test refuse to run unless all 35 monthly files are present and the test covers all 9 months.
 3. **Opened once.** Test-month roll counts, roll-rate matrices and calibration appear in monitoring and counts only after `holdout_result.json` exists. The freeze refuses to run before `artefacts/power_check.json` exists.
 4. **Repossession with no delinquency status.** A *t*+1 row with repossessedIndicator true, no zero-balance code and no delinquency status counts as rolled, not as missing.
+
+### Amendment 2, 25 Dec 2026: data fact, no frozen number changes
+
+Found while sanity-checking burn-in months (Jan to Jul 2024), before any train, validation or test outcome was read. From the Jul 2024 file on, the filer leaves out currentDelinquencyStatus when it is 0. The Jun 2024 file has 40,618 explicit zeros; the Jul 2024 file has none, and 37,825 open loans have no status. Read literally, sections 3 and 4 would drop those loans as "no delinquency status" and count 18% of June's bucket as missing in July. So an open loan with a reported balance, no zero-balance code and no status counts as 0 days past due. The panel marks these rows and `artefacts/reconciliation.json` counts them by month. Blank rows after a repurchase have no balance and are unaffected. Other omitted fields (for example totalActualAmountPaid on about 1% of open loans) stay missing.
