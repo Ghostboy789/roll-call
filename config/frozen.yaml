@@ -1,0 +1,47 @@
+# Frozen numbers from ANALYSIS_PLAN.md. tests/test_plan.py checks that the two agree.
+cik: "0002009921"
+n_filings: 35
+first_report: "2024-01"
+last_report: "2026-11"
+
+capacity: 0.25
+bar_points: 5.0
+floor_points: 2.0
+seed: 2024
+bootstrap_draws: 2000
+missing_flag_share: 0.02
+power_halfwidth_limit: 3.0
+
+dpd_min: 1
+dpd_max: 29
+roll_dpd: 30
+roll_zero_balance_codes: [4]
+paid_zero_balance_codes: [1]
+
+months:
+  burn_in: ["2024-01", "2024-06"]
+  train: ["2024-07", "2025-06"]
+  gap1: ["2025-07", "2025-07"]
+  validation: ["2025-08", "2025-12"]
+  gap2: ["2026-01", "2026-01"]
+  test: ["2026-02", "2026-10"]
+
+simple_rules: [dpd, balance, dpd_x_balance]
+
+lgbm_fixed:
+  n_estimators: 400
+  subsample: 0.8
+  subsample_freq: 1
+  colsample_bytree: 0.8
+lgbm_grid:
+  num_leaves: [15, 31, 63]
+  learning_rate: [0.03, 0.1]
+  min_child_samples: [100, 400]
+monotone_increasing: [dpd, dpd_prev, max_dpd_6m, n_30plus_6m, n_late_6m]
+scorecard_features: [dpd, dpd_prev, n_30plus_6m, paid_to_sched, credit_score, pti]
+scorecard_C: 1.0
+state_smoothing: 100
+
+psi_green: 0.10
+psi_red: 0.25
+calibration_green: [0.85, 1.15]
