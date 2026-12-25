@@ -1,0 +1,18 @@
+{
+ "validation_capture_at_25": {
+  "dpd": 28.948226547359663,
+  "balance": 40.63010476608798,
+  "dpd_x_balance": 37.21948844985923
+ },
+ "comparator": "balance",
+ "comparator_name": "sorting by balance",
+ "scorecard_validation_capture_at_25": 51.64408702271537,
+ "validation_rows": 42985,
+ "validation_months": [
+  "2025-08",
+  "2025-09",
+  "2025-10",
+  "2025-11",
+  "2025-12"
+ ]
+}

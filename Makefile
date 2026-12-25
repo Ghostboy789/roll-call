@@ -3,7 +3,7 @@ DATA ?= $(CURDIR)/../roll-call-internal
 PY = .venv/bin/python
 LGB = .venv/lib/python3.12/site-packages/lightgbm/lib/lib_lightgbm.dylib
 
-.PHONY: env check filings download parse panel dataset power freeze test-open monitor site
+.PHONY: env check filings download parse panel dataset baseline power freeze test-open monitor site
 
 env:
 	uv venv -p 3.12 .venv && uv pip install --python $(PY) -r requirements.txt
@@ -30,6 +30,9 @@ panel:
 
 dataset:
 	$(PY) -m rollcall.split "$(DATA)/parquet" "$(DATA)/dataset_sealed.parquet"
+
+baseline:
+	$(PY) -m rollcall.baseline "$(DATA)/dataset_sealed.parquet"
 
 power:
 	$(PY) -m rollcall.power "$(DATA)/dataset_sealed.parquet"
